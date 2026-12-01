@@ -1,0 +1,42 @@
+﻿578 subjects
+reorient done
+hd-bet done
+[201/578] IXI233-IOP-0875 ok {'dice': 0.9567, 'ncc': 0.4351, 'native_brain_ml': 1180.3, 'seconds': 45.1}
+[202/578] IXI231-IOP-0866 ok {'dice': 0.9618, 'ncc': 0.4589, 'native_brain_ml': 1413.8, 'seconds': 47.8}
+[205/578] IXI232-IOP-0898 ok {'dice': 0.9614, 'ncc': 0.458, 'native_brain_ml': 1355.1, 'seconds': 48.4}
+[253/578] IXI035-IOP-0873 ok {'dice': 0.9577, 'ncc': 0.4094, 'native_brain_ml': 1535.2, 'seconds': 50.8}
+[262/578] IXI234-IOP-0870 ok {'dice': 0.966, 'ncc': 0.4537, 'native_brain_ml': 1411.7, 'seconds': 47.4}
+[268/578] IXI238-IOP-0883 ok {'dice': 0.9612, 'ncc': 0.4839, 'native_brain_ml': 1317.2, 'seconds': 45.9}
+[272/578] IXI293-IOP-0876 ok {'dice': 0.9543, 'ncc': 0.3083, 'native_brain_ml': 1503.7, 'seconds': 48.0}
+[280/578] IXI303-IOP-0968 ok {'dice': 0.9626, 'ncc': 0.4726, 'native_brain_ml': 1435.2, 'seconds': 47.0}
+[290/578] IXI310-IOP-0890 ok {'dice': 0.9681, 'ncc': 0.4269, 'native_brain_ml': 1326.7, 'seconds': 44.3}
+[294/578] IXI314-IOP-0889 ok {'dice': 0.9658, 'ncc': 0.4523, 'native_brain_ml': 1644.4, 'seconds': 50.9}
+[296/578] IXI322-IOP-0891 ok {'dice': 0.9565, 'ncc': 0.4272, 'native_brain_ml': 1526.6, 'seconds': 49.1}
+[300/578] IXI333-IOP-0926 ok {'dice': 0.9641, 'ncc': 0.4926, 'native_brain_ml': 1552.8, 'seconds': 49.1}
+[301/578] IXI337-IOP-0929 ok {'dice': 0.9627, 'ncc': 0.4323, 'native_brain_ml': 1395.1, 'seconds': 47.8}
+[321/578] IXI345-IOP-0928 ok {'dice': 0.9642, 'ncc': 0.4471, 'native_brain_ml': 1524.4, 'seconds': 44.2}
+[322/578] IXI347-IOP-0927 ok {'dice': 0.9623, 'ncc': 0.4743, 'native_brain_ml': 1488.8, 'seconds': 49.3}
+[344/578] IXI340-IOP-0915 ok {'dice': 0.9698, 'ncc': 0.4642, 'native_brain_ml': 1670.1, 'seconds': 53.6}
+[373/578] IXI371-IOP-0970 ok {'dice': 0.9613, 'ncc': 0.4515, 'native_brain_ml': 1245.4, 'seconds': 41.3}
+[390/578] IXI372-IOP-0971 ok {'dice': 0.9672, 'ncc': 0.3991, 'native_brain_ml': 1692.8, 'seconds': 49.4}
+[410/578] IXI395-IOP-0969 ok {'dice': 0.9604, 'ncc': 0.432, 'native_brain_ml': 1542.6, 'seconds': 48.6}
+[411/578] IXI425-IOP-0988 ok {'dice': 0.9568, 'ncc': 0.4066, 'native_brain_ml': 1188.2, 'seconds': 47.5}
+[417/578] IXI442-IOP-1041 ok {'dice': 0.9621, 'ncc': 0.344, 'native_brain_ml': 1848.6, 'seconds': 52.6}
+[418/578] IXI462-IOP-1042 ok {'dice': 0.9635, 'ncc': 0.3337, 'native_brain_ml': 1378.8, 'seconds': 44.1}
+[419/578] IXI463-IOP-1043 ok {'dice': 0.9553, 'ncc': 0.4396, 'native_brain_ml': 1399.9, 'seconds': 45.2}
+[421/578] IXI470-IOP-1030 ok {'dice': 0.9573, 'ncc': 0.4508, 'native_brain_ml': 1850.4, 'seconds': 53.3}
+[423/578] IXI473-IOP-1137 ok {'dice': 0.9665, 'ncc': 0.4748, 'native_brain_ml': 1678.0, 'seconds': 48.9}
+[453/578] IXI474-IOP-1138 ok {'dice': 0.9618, 'ncc': 0.4034, 'native_brain_ml': 1273.9, 'seconds': 45.1}
+[478/578] IXI476-IOP-1140 ok {'dice': 0.9611, 'ncc': 0.3927, 'native_brain_ml': 1384.3, 'seconds': 43.5}
+[479/578] IXI478-IOP-1142 ok {'dice': 0.9663, 'ncc': 0.4761, 'native_brain_ml': 1503.0, 'seconds': 46.1}
+[483/578] IXI510-IOP-1143 ok {'dice': 0.96, 'ncc': 0.4336, 'native_brain_ml': 1471.7, 'seconds': 47.0}
+[484/578] IXI541-IOP-1146 ok {'dice': 0.9612, 'ncc': 0.4485, 'native_brain_ml': 1362.8, 'seconds': 46.8}
+[504/578] IXI542-IOP-1147 ok {'dice': 0.9653, 'ncc': 0.476, 'native_brain_ml': 1150.4, 'seconds': 43.0}
+[506/578] IXI547-IOP-1149 ok {'dice': 0.9623, 'ncc': 0.465, 'native_brain_ml': 1273.5, 'seconds': 45.1}
+[507/578] IXI548-IOP-1150 ok {'dice': 0.9484, 'ncc': 0.3524, 'native_brain_ml': 1083.2, 'seconds': 40.9}
+[519/578] IXI571-IOP-1154 ok {'dice': 0.9453, 'ncc': 0.4484, 'native_brain_ml': 1366.2, 'seconds': 44.8}
+[527/578] IXI573-IOP-1155 ok {'dice': 0.958, 'ncc': 0.3889, 'native_brain_ml': 1219.1, 'seconds': 44.1}
+[576/578] IXI574-IOP-1156 ok {'dice': 0.9646, 'ncc': 0.4096, 'native_brain_ml': 1477.8, 'seconds': 44.7}
+[577/578] IXI588-IOP-1158 ok {'dice': 0.9651, 'ncc': 0.4855, 'native_brain_ml': 1389.1, 'seconds': 39.2}
+[578/578] IXI597-IOP-1161 ok {'dice': 0.9537, 'ncc': 0.4536, 'native_brain_ml': 1215.4, 'seconds': 36.8}
+ALL DONE

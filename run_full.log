@@ -1,0 +1,1290 @@
+﻿578 subjects
+reorient done
+hd-bet 20/573
+hd-bet 40/573
+hd-bet 60/573
+hd-bet 80/573
+hd-bet 100/573
+hd-bet 120/573
+hd-bet 140/573
+hd-bet 160/573
+hd-bet 180/573
+hd-bet 200/573
+hd-bet 220/573
+hd-bet 240/573
+hd-bet 260/573
+hd-bet 280/573
+hd-bet 300/573
+hd-bet 320/573
+hd-bet 340/573
+hd-bet 360/573
+hd-bet 380/573
+hd-bet 400/573
+hd-bet 420/573
+hd-bet 440/573
+hd-bet 460/573
+hd-bet 480/573
+hd-bet 500/573
+hd-bet 520/573
+hd-bet 540/573
+hd-bet 560/573
+hd-bet 573/573
+hd-bet done
+[6/578] IXI019-Guys-0702 ok {'dice': 0.9698, 'ncc': 0.4398, 'native_brain_ml': 1578.3, 'seconds': 36.3}
+[7/578] IXI016-Guys-0697 ok {'dice': 0.9698, 'ncc': 0.4219, 'native_brain_ml': 1440.3, 'seconds': 37.6}
+[8/578] IXI017-Guys-0698 ok {'dice': 0.9689, 'ncc': 0.4924, 'native_brain_ml': 1553.1, 'seconds': 39.1}
+[9/578] IXI020-Guys-0700 ok {'dice': 0.9659, 'ncc': 0.5072, 'native_brain_ml': 1507.9, 'seconds': 38.0}
+[10/578] IXI021-Guys-0703 ok {'dice': 0.9557, 'ncc': 0.5162, 'native_brain_ml': 1582.3, 'seconds': 38.6}
+[11/578] IXI022-Guys-0701 ok {'dice': 0.9659, 'ncc': 0.4871, 'native_brain_ml': 1657.9, 'seconds': 38.5}
+[12/578] IXI023-Guys-0699 ok {'dice': 0.967, 'ncc': 0.4904, 'native_brain_ml': 1398.1, 'seconds': 36.9}
+[13/578] IXI024-Guys-0705 ok {'dice': 0.9681, 'ncc': 0.5044, 'native_brain_ml': 1390.5, 'seconds': 35.9}
+[14/578] IXI025-Guys-0852 ok {'dice': 0.9654, 'ncc': 0.4799, 'native_brain_ml': 1459.7, 'seconds': 36.0}
+[15/578] IXI026-Guys-0696 ok {'dice': 0.969, 'ncc': 0.4703, 'native_brain_ml': 1271.8, 'seconds': 35.6}
+[16/578] IXI028-Guys-1038 ok {'dice': 0.9672, 'ncc': 0.4133, 'native_brain_ml': 1368.4, 'seconds': 34.2}
+[17/578] IXI027-Guys-0710 ok {'dice': 0.9701, 'ncc': 0.4795, 'native_brain_ml': 1553.9, 'seconds': 39.0}
+[18/578] IXI029-Guys-0829 ok {'dice': 0.9672, 'ncc': 0.4414, 'native_brain_ml': 1221.1, 'seconds': 35.5}
+[19/578] IXI031-Guys-0797 ok {'dice': 0.9692, 'ncc': 0.4354, 'native_brain_ml': 1500.0, 'seconds': 34.4}
+[20/578] IXI030-Guys-0708 ok {'dice': 0.9675, 'ncc': 0.4941, 'native_brain_ml': 1583.8, 'seconds': 38.5}
+[21/578] IXI035-IOP-0873 ERROR
+Traceback (most recent call last):
+  File "D:\IXI\code\preprocess.py", line 87, in process_one
+    n4 = ants.n4_bias_field_correction(den, mask=mask, shrink_factor=4,
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\IXI\env\Lib\site-packages\ants\ops\bias_correction.py", line 276, in n4_bias_field_correction
+    libfn(processed_args)
+RuntimeError: D:\a\ANTsPy\ANTsPy\itksource\Modules\Core\Common\include\itkImageSink.hxx:241:
+ITK ERROR: LabelStatisticsImageFilter(00000122087277A0): Inputs do not occupy the same physical space! 
+InputImage Direction: -9.9936016e-01 -5.6503103e-03 -3.5317893e-02
+-4.3275642e-06 -9.8742393e-01 1.5809484e-01
+-3.5767012e-02 1.5799383e-01 9.8679211e-01
+, InputImagePrimary Direction: -9.9936013e-01 -5.6459295e-03 -3.5317887e-02
+0.0000000e+00 -9.8742393e-01 1.5809483e-01
+-3.5767707e-02 1.5799398e-01 9.8679211e-01
+
+	Tolerance: 1.0000000e-06
+
+
+[22/578] IXI033-HH-1259 ok {'dice': 0.9649, 'ncc': 0.4752, 'native_brain_ml': 1466.4, 'seconds': 38.7}
+[23/578] IXI034-HH-1260 ok {'dice': 0.9601, 'ncc': 0.5297, 'native_brain_ml': 1461.8, 'seconds': 37.8}
+[24/578] IXI036-Guys-0736 ok {'dice': 0.9632, 'ncc': 0.5038, 'native_brain_ml': 1606.0, 'seconds': 37.1}
+[25/578] IXI037-Guys-0704 ok {'dice': 0.9707, 'ncc': 0.4761, 'native_brain_ml': 1410.4, 'seconds': 32.5}
+[26/578] IXI039-HH-1261 ok {'dice': 0.9633, 'ncc': 0.5055, 'native_brain_ml': 1645.2, 'seconds': 35.6}
+[27/578] IXI038-Guys-0729 ok {'dice': 0.9667, 'ncc': 0.4969, 'native_brain_ml': 1532.7, 'seconds': 38.2}
+[28/578] IXI040-Guys-0724 ok {'dice': 0.964, 'ncc': 0.465, 'native_brain_ml': 1244.4, 'seconds': 34.1}
+[29/578] IXI042-Guys-0725 ok {'dice': 0.9534, 'ncc': 0.4929, 'native_brain_ml': 1343.6, 'seconds': 35.1}
+[30/578] IXI041-Guys-0706 ok {'dice': 0.9669, 'ncc': 0.5173, 'native_brain_ml': 1660.0, 'seconds': 37.6}
+[31/578] IXI043-Guys-0714 ok {'dice': 0.9638, 'ncc': 0.4997, 'native_brain_ml': 1391.7, 'seconds': 33.0}
+[32/578] IXI044-Guys-0712 ok {'dice': 0.9675, 'ncc': 0.4778, 'native_brain_ml': 1346.5, 'seconds': 33.6}
+[33/578] IXI045-Guys-0713 ok {'dice': 0.965, 'ncc': 0.4095, 'native_brain_ml': 1517.6, 'seconds': 38.6}
+[34/578] IXI046-Guys-0824 ok {'dice': 0.9676, 'ncc': 0.5287, 'native_brain_ml': 1349.5, 'seconds': 35.2}
+[35/578] IXI048-HH-1326 ok {'dice': 0.9672, 'ncc': 0.4106, 'native_brain_ml': 1617.9, 'seconds': 37.6}
+[36/578] IXI049-HH-1358 ok {'dice': 0.971, 'ncc': 0.5474, 'native_brain_ml': 1587.4, 'seconds': 37.3}
+[37/578] IXI050-Guys-0711 ok {'dice': 0.9655, 'ncc': 0.4783, 'native_brain_ml': 1499.3, 'seconds': 37.5}
+[38/578] IXI051-HH-1328 ok {'dice': 0.9664, 'ncc': 0.5618, 'native_brain_ml': 1503.2, 'seconds': 37.1}
+[39/578] IXI052-HH-1343 ok {'dice': 0.9667, 'ncc': 0.4842, 'native_brain_ml': 1603.9, 'seconds': 38.5}
+[40/578] IXI053-Guys-0727 ok {'dice': 0.9616, 'ncc': 0.4788, 'native_brain_ml': 1565.5, 'seconds': 35.7}
+[41/578] IXI054-Guys-0707 ok {'dice': 0.9611, 'ncc': 0.4771, 'native_brain_ml': 1281.2, 'seconds': 35.0}
+[42/578] IXI055-Guys-0730 ok {'dice': 0.9671, 'ncc': 0.4977, 'native_brain_ml': 1435.3, 'seconds': 35.1}
+[43/578] IXI056-HH-1327 ok {'dice': 0.9652, 'ncc': 0.4332, 'native_brain_ml': 1566.4, 'seconds': 35.9}
+[44/578] IXI057-HH-1342 ok {'dice': 0.9649, 'ncc': 0.5261, 'native_brain_ml': 1528.8, 'seconds': 36.9}
+[45/578] IXI058-Guys-0726 ok {'dice': 0.9674, 'ncc': 0.5098, 'native_brain_ml': 1792.6, 'seconds': 39.7}
+[46/578] IXI059-HH-1284 ok {'dice': 0.9604, 'ncc': 0.44, 'native_brain_ml': 1451.5, 'seconds': 37.4}
+[47/578] IXI060-Guys-0709 ok {'dice': 0.9663, 'ncc': 0.503, 'native_brain_ml': 1590.6, 'seconds': 38.4}
+[48/578] IXI061-Guys-0715 ok {'dice': 0.9653, 'ncc': 0.4826, 'native_brain_ml': 1312.8, 'seconds': 33.6}
+[49/578] IXI062-Guys-0740 ok {'dice': 0.9697, 'ncc': 0.4302, 'native_brain_ml': 1523.8, 'seconds': 38.1}
+[50/578] IXI063-Guys-0742 ok {'dice': 0.9552, 'ncc': 0.4893, 'native_brain_ml': 1633.5, 'seconds': 38.3}
+[51/578] IXI064-Guys-0743 ok {'dice': 0.9626, 'ncc': 0.4742, 'native_brain_ml': 1480.8, 'seconds': 37.4}
+[52/578] IXI065-Guys-0744 ok {'dice': 0.9633, 'ncc': 0.4856, 'native_brain_ml': 1466.4, 'seconds': 36.6}
+[53/578] IXI066-Guys-0731 ok {'dice': 0.9683, 'ncc': 0.5001, 'native_brain_ml': 1256.4, 'seconds': 33.6}
+[54/578] IXI067-HH-1356 ok {'dice': 0.9674, 'ncc': 0.5184, 'native_brain_ml': 1696.5, 'seconds': 40.0}
+[55/578] IXI068-Guys-0756 ok {'dice': 0.9665, 'ncc': 0.5273, 'native_brain_ml': 1340.1, 'seconds': 36.0}
+[56/578] IXI069-Guys-0769 ok {'dice': 0.9638, 'ncc': 0.4903, 'native_brain_ml': 1175.3, 'seconds': 33.7}
+[57/578] IXI070-Guys-0767 ok {'dice': 0.9644, 'ncc': 0.4544, 'native_brain_ml': 1431.4, 'seconds': 33.9}
+[58/578] IXI071-Guys-0770 ok {'dice': 0.9703, 'ncc': 0.5259, 'native_brain_ml': 1225.5, 'seconds': 33.8}
+[59/578] IXI072-HH-2324 ok {'dice': 0.97, 'ncc': 0.4384, 'native_brain_ml': 1579.2, 'seconds': 37.5}
+[60/578] IXI073-Guys-0755 ok {'dice': 0.9684, 'ncc': 0.4969, 'native_brain_ml': 1274.8, 'seconds': 32.9}
+[61/578] IXI074-Guys-0771 ok {'dice': 0.96, 'ncc': 0.5054, 'native_brain_ml': 1363.5, 'seconds': 36.0}
+[62/578] IXI075-Guys-0754 ok {'dice': 0.9673, 'ncc': 0.4939, 'native_brain_ml': 1182.4, 'seconds': 33.9}
+[63/578] IXI076-Guys-0753 ok {'dice': 0.9618, 'ncc': 0.511, 'native_brain_ml': 1338.9, 'seconds': 35.0}
+[64/578] IXI077-Guys-0752 ok {'dice': 0.9707, 'ncc': 0.5103, 'native_brain_ml': 1253.3, 'seconds': 34.0}
+[65/578] IXI078-Guys-0751 ok {'dice': 0.9659, 'ncc': 0.5051, 'native_brain_ml': 1535.3, 'seconds': 34.8}
+[66/578] IXI079-HH-1388 ok {'dice': 0.966, 'ncc': 0.4714, 'native_brain_ml': 1193.2, 'seconds': 34.5}
+[67/578] IXI080-HH-1341 ok {'dice': 0.9635, 'ncc': 0.5164, 'native_brain_ml': 1294.0, 'seconds': 34.1}
+[68/578] IXI081-Guys-0855 ok {'dice': 0.9684, 'ncc': 0.5019, 'native_brain_ml': 1198.6, 'seconds': 33.0}
+[69/578] IXI083-HH-1357 ok {'dice': 0.9598, 'ncc': 0.5069, 'native_brain_ml': 1502.8, 'seconds': 38.2}
+[70/578] IXI084-Guys-0741 ok {'dice': 0.9697, 'ncc': 0.4807, 'native_brain_ml': 1321.4, 'seconds': 34.7}
+[71/578] IXI085-Guys-0759 ok {'dice': 0.9601, 'ncc': 0.4241, 'native_brain_ml': 1444.5, 'seconds': 36.2}
+[72/578] IXI086-Guys-0728 ok {'dice': 0.9651, 'ncc': 0.4412, 'native_brain_ml': 1533.2, 'seconds': 37.9}
+[73/578] IXI087-Guys-0768 ok {'dice': 0.9602, 'ncc': 0.501, 'native_brain_ml': 1455.7, 'seconds': 37.4}
+[74/578] IXI088-Guys-0758 ok {'dice': 0.968, 'ncc': 0.4895, 'native_brain_ml': 1401.2, 'seconds': 32.9}
+[75/578] IXI089-Guys-0757 ok {'dice': 0.9703, 'ncc': 0.4967, 'native_brain_ml': 1499.7, 'seconds': 35.9}
+[76/578] IXI090-Guys-0800 ok {'dice': 0.9694, 'ncc': 0.5032, 'native_brain_ml': 1436.7, 'seconds': 34.8}
+[77/578] IXI091-Guys-0762 ok {'dice': 0.9678, 'ncc': 0.5214, 'native_brain_ml': 1607.3, 'seconds': 37.9}
+[78/578] IXI092-HH-1436 ok {'dice': 0.9631, 'ncc': 0.4533, 'native_brain_ml': 1547.9, 'seconds': 36.9}
+[79/578] IXI093-HH-1359 ok {'dice': 0.9593, 'ncc': 0.4885, 'native_brain_ml': 1517.1, 'seconds': 34.9}
+[80/578] IXI094-HH-1355 ok {'dice': 0.9586, 'ncc': 0.4676, 'native_brain_ml': 1445.9, 'seconds': 37.3}
+[81/578] IXI095-HH-1390 ok {'dice': 0.9631, 'ncc': 0.5049, 'native_brain_ml': 1393.6, 'seconds': 36.9}
+[82/578] IXI096-HH-1391 ok {'dice': 0.9648, 'ncc': 0.4988, 'native_brain_ml': 1598.6, 'seconds': 37.7}
+[83/578] IXI097-HH-1619 ok {'dice': 0.9665, 'ncc': 0.5336, 'native_brain_ml': 1462.9, 'seconds': 37.5}
+[84/578] IXI098-Guys-0745 ok {'dice': 0.9684, 'ncc': 0.4653, 'native_brain_ml': 1471.9, 'seconds': 37.6}
+[85/578] IXI099-Guys-0748 ok {'dice': 0.9689, 'ncc': 0.4434, 'native_brain_ml': 1718.9, 'seconds': 36.7}
+[86/578] IXI100-Guys-0747 ok {'dice': 0.9664, 'ncc': 0.4918, 'native_brain_ml': 1507.3, 'seconds': 38.5}
+[87/578] IXI101-Guys-0749 ok {'dice': 0.9693, 'ncc': 0.4444, 'native_brain_ml': 1665.8, 'seconds': 36.7}
+[88/578] IXI102-HH-1416 ok {'dice': 0.9643, 'ncc': 0.5445, 'native_brain_ml': 1427.4, 'seconds': 35.9}
+[89/578] IXI103-Guys-0750 ok {'dice': 0.9687, 'ncc': 0.4944, 'native_brain_ml': 1564.6, 'seconds': 36.5}
+[90/578] IXI104-HH-1450 ok {'dice': 0.9629, 'ncc': 0.4738, 'native_brain_ml': 1261.4, 'seconds': 35.6}
+[91/578] IXI105-HH-1471 ok {'dice': 0.967, 'ncc': 0.523, 'native_brain_ml': 1480.5, 'seconds': 37.2}
+[92/578] IXI106-Guys-0760 ok {'dice': 0.9697, 'ncc': 0.494, 'native_brain_ml': 1749.6, 'seconds': 39.4}
+[93/578] IXI107-Guys-0761 ok {'dice': 0.9606, 'ncc': 0.3968, 'native_brain_ml': 1278.4, 'seconds': 32.5}
+[94/578] IXI108-Guys-0865 ok {'dice': 0.9622, 'ncc': 0.4665, 'native_brain_ml': 1557.5, 'seconds': 35.4}
+[95/578] IXI109-Guys-0732 ok {'dice': 0.9626, 'ncc': 0.4806, 'native_brain_ml': 1380.7, 'seconds': 37.5}
+[96/578] IXI110-Guys-0733 ok {'dice': 0.967, 'ncc': 0.4531, 'native_brain_ml': 1411.2, 'seconds': 36.4}
+[97/578] IXI111-Guys-0734 ok {'dice': 0.9663, 'ncc': 0.4879, 'native_brain_ml': 1536.1, 'seconds': 36.4}
+[98/578] IXI112-Guys-0735 ok {'dice': 0.9672, 'ncc': 0.5137, 'native_brain_ml': 1529.7, 'seconds': 38.8}
+[99/578] IXI113-Guys-0776 ok {'dice': 0.9628, 'ncc': 0.5064, 'native_brain_ml': 1273.9, 'seconds': 34.2}
+[100/578] IXI114-Guys-0737 ok {'dice': 0.9694, 'ncc': 0.5279, 'native_brain_ml': 1180.1, 'seconds': 33.0}
+[101/578] IXI115-Guys-0738 ok {'dice': 0.9658, 'ncc': 0.4833, 'native_brain_ml': 1418.8, 'seconds': 35.7}
+[102/578] IXI117-Guys-0763 ok {'dice': 0.9678, 'ncc': 0.5036, 'native_brain_ml': 1345.0, 'seconds': 36.4}
+[103/578] IXI118-Guys-0764 ok {'dice': 0.9706, 'ncc': 0.4712, 'native_brain_ml': 1307.6, 'seconds': 33.1}
+[104/578] IXI119-Guys-0765 ok {'dice': 0.9683, 'ncc': 0.4873, 'native_brain_ml': 1212.0, 'seconds': 35.9}
+[105/578] IXI120-Guys-0766 ok {'dice': 0.9622, 'ncc': 0.4589, 'native_brain_ml': 1259.3, 'seconds': 35.6}
+[106/578] IXI121-Guys-0772 ok {'dice': 0.9638, 'ncc': 0.4698, 'native_brain_ml': 1501.6, 'seconds': 37.0}
+[107/578] IXI122-Guys-0773 ok {'dice': 0.9647, 'ncc': 0.4778, 'native_brain_ml': 1443.8, 'seconds': 34.6}
+[108/578] IXI123-Guys-0774 ok {'dice': 0.9587, 'ncc': 0.4509, 'native_brain_ml': 1256.0, 'seconds': 34.6}
+[109/578] IXI126-HH-1437 ok {'dice': 0.9682, 'ncc': 0.5038, 'native_brain_ml': 1616.8, 'seconds': 38.8}
+[110/578] IXI128-HH-1470 ok {'dice': 0.9662, 'ncc': 0.5521, 'native_brain_ml': 1420.8, 'seconds': 36.1}
+[111/578] IXI127-HH-1451 ok {'dice': 0.9659, 'ncc': 0.4793, 'native_brain_ml': 1415.8, 'seconds': 36.6}
+[112/578] IXI129-Guys-0775 ok {'dice': 0.9694, 'ncc': 0.5276, 'native_brain_ml': 1719.2, 'seconds': 38.5}
+[113/578] IXI130-HH-1528 ok {'dice': 0.9686, 'ncc': 0.5168, 'native_brain_ml': 1542.5, 'seconds': 37.9}
+[114/578] IXI131-HH-1527 ok {'dice': 0.9624, 'ncc': 0.4933, 'native_brain_ml': 1597.4, 'seconds': 38.0}
+[115/578] IXI132-HH-1415 ok {'dice': 0.9583, 'ncc': 0.4742, 'native_brain_ml': 1389.4, 'seconds': 37.0}
+[116/578] IXI135-Guys-0779 ok {'dice': 0.9658, 'ncc': 0.4523, 'native_brain_ml': 1409.0, 'seconds': 38.1}
+[117/578] IXI134-Guys-0780 ok {'dice': 0.9697, 'ncc': 0.4907, 'native_brain_ml': 1552.1, 'seconds': 39.5}
+[118/578] IXI136-HH-1452 ok {'dice': 0.9721, 'ncc': 0.5086, 'native_brain_ml': 1574.8, 'seconds': 37.7}
+[119/578] IXI137-HH-1472 ok {'dice': 0.9671, 'ncc': 0.5113, 'native_brain_ml': 1485.9, 'seconds': 38.2}
+[120/578] IXI138-Guys-0746 ok {'dice': 0.9677, 'ncc': 0.464, 'native_brain_ml': 1575.6, 'seconds': 38.1}
+[121/578] IXI139-Guys-0815 ok {'dice': 0.9496, 'ncc': 0.4322, 'native_brain_ml': 1526.3, 'seconds': 38.1}
+[122/578] IXI141-Guys-0789 ok {'dice': 0.9672, 'ncc': 0.5081, 'native_brain_ml': 1315.3, 'seconds': 32.1}
+[123/578] IXI140-Guys-0787 ok {'dice': 0.9577, 'ncc': 0.5139, 'native_brain_ml': 1354.4, 'seconds': 35.5}
+[124/578] IXI142-Guys-0786 ok {'dice': 0.9677, 'ncc': 0.5104, 'native_brain_ml': 1347.0, 'seconds': 33.2}
+[125/578] IXI143-Guys-0785 ok {'dice': 0.9643, 'ncc': 0.4372, 'native_brain_ml': 1290.2, 'seconds': 34.6}
+[126/578] IXI144-Guys-0788 ok {'dice': 0.9644, 'ncc': 0.5064, 'native_brain_ml': 1352.1, 'seconds': 37.2}
+[127/578] IXI145-Guys-0781 ok {'dice': 0.966, 'ncc': 0.4625, 'native_brain_ml': 1579.5, 'seconds': 34.5}
+[128/578] IXI146-HH-1389 ok {'dice': 0.967, 'ncc': 0.4312, 'native_brain_ml': 1523.9, 'seconds': 39.4}
+[129/578] IXI148-HH-1453 ok {'dice': 0.9629, 'ncc': 0.4573, 'native_brain_ml': 1564.4, 'seconds': 37.9}
+[130/578] IXI150-HH-1550 ok {'dice': 0.9641, 'ncc': 0.5147, 'native_brain_ml': 1213.1, 'seconds': 34.1}
+[131/578] IXI151-Guys-0793 ok {'dice': 0.9571, 'ncc': 0.491, 'native_brain_ml': 1467.9, 'seconds': 35.5}
+[132/578] IXI153-Guys-0782 ok {'dice': 0.9641, 'ncc': 0.4628, 'native_brain_ml': 1495.5, 'seconds': 39.1}
+[133/578] IXI154-Guys-0821 ok {'dice': 0.9682, 'ncc': 0.4536, 'native_brain_ml': 1410.5, 'seconds': 38.2}
+[134/578] IXI156-Guys-0837 ok {'dice': 0.963, 'ncc': 0.4907, 'native_brain_ml': 1418.6, 'seconds': 37.7}
+[135/578] IXI158-Guys-0783 ok {'dice': 0.9684, 'ncc': 0.458, 'native_brain_ml': 1316.2, 'seconds': 32.4}
+[136/578] IXI157-Guys-0816 ok {'dice': 0.9653, 'ncc': 0.4289, 'native_brain_ml': 1576.7, 'seconds': 41.4}
+[137/578] IXI159-HH-1549 ok {'dice': 0.9681, 'ncc': 0.4297, 'native_brain_ml': 1220.1, 'seconds': 35.0}
+[138/578] IXI160-HH-1637 ok {'dice': 0.9602, 'ncc': 0.4866, 'native_brain_ml': 1233.4, 'seconds': 35.1}
+[139/578] IXI161-HH-2533 ok {'dice': 0.9674, 'ncc': 0.4955, 'native_brain_ml': 1432.0, 'seconds': 37.1}
+[140/578] IXI162-HH-1548 ok {'dice': 0.969, 'ncc': 0.4599, 'native_brain_ml': 1515.8, 'seconds': 37.6}
+[141/578] IXI163-HH-1621 ok {'dice': 0.972, 'ncc': 0.5577, 'native_brain_ml': 1551.7, 'seconds': 36.6}
+[142/578] IXI164-Guys-0844 ok {'dice': 0.9635, 'ncc': 0.4399, 'native_brain_ml': 1429.3, 'seconds': 32.9}
+[143/578] IXI165-HH-1589 ok {'dice': 0.9676, 'ncc': 0.5085, 'native_brain_ml': 1606.8, 'seconds': 36.7}
+[144/578] IXI166-Guys-0846 ok {'dice': 0.9649, 'ncc': 0.4708, 'native_brain_ml': 1275.4, 'seconds': 34.8}
+[145/578] IXI167-HH-1569 ok {'dice': 0.9627, 'ncc': 0.4529, 'native_brain_ml': 1507.4, 'seconds': 36.5}
+[146/578] IXI168-HH-1607 ok {'dice': 0.9626, 'ncc': 0.4742, 'native_brain_ml': 1542.0, 'seconds': 40.2}
+[147/578] IXI169-Guys-0842 ok {'dice': 0.9606, 'ncc': 0.472, 'native_brain_ml': 1348.8, 'seconds': 35.6}
+[148/578] IXI170-Guys-0843 ok {'dice': 0.9608, 'ncc': 0.4767, 'native_brain_ml': 1245.0, 'seconds': 33.9}
+[149/578] IXI173-HH-1590 ok {'dice': 0.9684, 'ncc': 0.5206, 'native_brain_ml': 1286.4, 'seconds': 35.6}
+[150/578] IXI174-HH-1571 ok {'dice': 0.9646, 'ncc': 0.49, 'native_brain_ml': 1185.2, 'seconds': 36.5}
+[151/578] IXI172-Guys-0982 ok {'dice': 0.9653, 'ncc': 0.3804, 'native_brain_ml': 1711.1, 'seconds': 38.8}
+[152/578] IXI175-HH-1570 ok {'dice': 0.9623, 'ncc': 0.26, 'native_brain_ml': 1530.0, 'seconds': 36.3}
+[153/578] IXI176-HH-1604 ok {'dice': 0.9655, 'ncc': 0.4699, 'native_brain_ml': 1444.1, 'seconds': 38.4}
+[154/578] IXI177-Guys-0831 ok {'dice': 0.972, 'ncc': 0.5171, 'native_brain_ml': 1611.6, 'seconds': 37.9}
+[155/578] IXI178-Guys-0778 ok {'dice': 0.9637, 'ncc': 0.4767, 'native_brain_ml': 1382.2, 'seconds': 35.2}
+[156/578] IXI180-HH-1605 ok {'dice': 0.9627, 'ncc': 0.4984, 'native_brain_ml': 1437.7, 'seconds': 36.9}
+[157/578] IXI179-Guys-0777 ok {'dice': 0.9673, 'ncc': 0.4624, 'native_brain_ml': 1678.6, 'seconds': 39.0}
+[158/578] IXI181-Guys-0790 ok {'dice': 0.96, 'ncc': 0.4729, 'native_brain_ml': 1801.2, 'seconds': 38.7}
+[159/578] IXI183-Guys-0791 ok {'dice': 0.9638, 'ncc': 0.4498, 'native_brain_ml': 1428.8, 'seconds': 37.5}
+[160/578] IXI184-Guys-0794 ok {'dice': 0.9634, 'ncc': 0.5027, 'native_brain_ml': 1532.8, 'seconds': 36.2}
+[161/578] IXI185-Guys-0795 ok {'dice': 0.9628, 'ncc': 0.4167, 'native_brain_ml': 1351.2, 'seconds': 32.6}
+[162/578] IXI186-Guys-0796 ok {'dice': 0.9701, 'ncc': 0.4997, 'native_brain_ml': 1391.5, 'seconds': 36.8}
+[163/578] IXI188-Guys-0798 ok {'dice': 0.9549, 'ncc': 0.4734, 'native_brain_ml': 1374.6, 'seconds': 36.9}
+[164/578] IXI189-Guys-0799 ok {'dice': 0.9644, 'ncc': 0.4962, 'native_brain_ml': 1346.3, 'seconds': 35.3}
+[165/578] IXI192-Guys-0878 ok {'dice': 0.9592, 'ncc': 0.4686, 'native_brain_ml': 1351.9, 'seconds': 33.8}
+[166/578] IXI191-Guys-0801 ok {'dice': 0.9606, 'ncc': 0.472, 'native_brain_ml': 1405.5, 'seconds': 36.5}
+[167/578] IXI193-Guys-0810 ok {'dice': 0.961, 'ncc': 0.4449, 'native_brain_ml': 1322.7, 'seconds': 34.0}
+[168/578] IXI194-Guys-0818 ok {'dice': 0.9637, 'ncc': 0.432, 'native_brain_ml': 1415.0, 'seconds': 35.6}
+[169/578] IXI195-HH-1620 ok {'dice': 0.9643, 'ncc': 0.5074, 'native_brain_ml': 1613.0, 'seconds': 35.9}
+[170/578] IXI196-Guys-0805 ok {'dice': 0.9714, 'ncc': 0.4888, 'native_brain_ml': 1366.8, 'seconds': 34.7}
+[171/578] IXI197-Guys-0811 ok {'dice': 0.9719, 'ncc': 0.4929, 'native_brain_ml': 1267.4, 'seconds': 34.7}
+[172/578] IXI198-Guys-0803 ok {'dice': 0.9681, 'ncc': 0.4974, 'native_brain_ml': 1609.3, 'seconds': 35.6}
+[173/578] IXI199-Guys-0802 ok {'dice': 0.9622, 'ncc': 0.4041, 'native_brain_ml': 1387.1, 'seconds': 36.7}
+[174/578] IXI200-Guys-0812 ok {'dice': 0.9658, 'ncc': 0.4828, 'native_brain_ml': 1284.1, 'seconds': 34.1}
+[175/578] IXI201-HH-1588 ok {'dice': 0.9655, 'ncc': 0.53, 'native_brain_ml': 1214.4, 'seconds': 34.5}
+[176/578] IXI202-HH-1526 ok {'dice': 0.9661, 'ncc': 0.4741, 'native_brain_ml': 1298.0, 'seconds': 35.6}
+[177/578] IXI204-HH-1651 ok {'dice': 0.9711, 'ncc': 0.4546, 'native_brain_ml': 1305.6, 'seconds': 31.1}
+[178/578] IXI205-HH-1649 ok {'dice': 0.9669, 'ncc': 0.4673, 'native_brain_ml': 1458.6, 'seconds': 36.7}
+[179/578] IXI206-HH-1650 ok {'dice': 0.9658, 'ncc': 0.5367, 'native_brain_ml': 1168.2, 'seconds': 35.5}
+[180/578] IXI207-Guys-0809 ok {'dice': 0.9663, 'ncc': 0.4907, 'native_brain_ml': 1437.7, 'seconds': 35.3}
+[181/578] IXI208-Guys-0808 ok {'dice': 0.97, 'ncc': 0.5023, 'native_brain_ml': 1542.7, 'seconds': 37.0}
+[182/578] IXI209-Guys-0804 ok {'dice': 0.9697, 'ncc': 0.4763, 'native_brain_ml': 1484.5, 'seconds': 35.1}
+[183/578] IXI210-Guys-0856 ok {'dice': 0.9669, 'ncc': 0.4743, 'native_brain_ml': 1562.0, 'seconds': 35.0}
+[184/578] IXI211-HH-1568 ok {'dice': 0.968, 'ncc': 0.4697, 'native_brain_ml': 1655.6, 'seconds': 37.4}
+[185/578] IXI212-HH-1643 ok {'dice': 0.9605, 'ncc': 0.406, 'native_brain_ml': 1326.8, 'seconds': 35.7}
+[186/578] IXI213-HH-1642 ok {'dice': 0.9647, 'ncc': 0.4623, 'native_brain_ml': 1190.9, 'seconds': 33.4}
+[187/578] IXI214-HH-1636 ok {'dice': 0.9614, 'ncc': 0.4684, 'native_brain_ml': 1406.0, 'seconds': 35.6}
+[188/578] IXI216-HH-1635 ok {'dice': 0.9692, 'ncc': 0.4792, 'native_brain_ml': 1461.1, 'seconds': 35.1}
+[189/578] IXI217-HH-1638 ok {'dice': 0.9667, 'ncc': 0.4854, 'native_brain_ml': 1347.2, 'seconds': 36.7}
+[190/578] IXI218-HH-1815 ok {'dice': 0.9688, 'ncc': 0.5278, 'native_brain_ml': 1481.6, 'seconds': 35.7}
+[191/578] IXI219-Guys-0894 ok {'dice': 0.966, 'ncc': 0.4743, 'native_brain_ml': 1276.9, 'seconds': 35.6}
+[192/578] IXI221-HH-1606 ok {'dice': 0.9657, 'ncc': 0.4712, 'native_brain_ml': 1485.6, 'seconds': 36.9}
+[193/578] IXI222-Guys-0819 ok {'dice': 0.9597, 'ncc': 0.5293, 'native_brain_ml': 1250.2, 'seconds': 35.2}
+[194/578] IXI223-Guys-0830 ok {'dice': 0.9692, 'ncc': 0.4922, 'native_brain_ml': 1477.9, 'seconds': 37.0}
+[195/578] IXI224-Guys-0823 ok {'dice': 0.9569, 'ncc': 0.517, 'native_brain_ml': 1334.9, 'seconds': 36.9}
+[196/578] IXI225-Guys-0832 ok {'dice': 0.9691, 'ncc': 0.4974, 'native_brain_ml': 1232.6, 'seconds': 33.6}
+[197/578] IXI226-HH-1618 ok {'dice': 0.9673, 'ncc': 0.5179, 'native_brain_ml': 1376.7, 'seconds': 36.1}
+[198/578] IXI227-Guys-0813 ok {'dice': 0.9684, 'ncc': 0.4867, 'native_brain_ml': 1209.2, 'seconds': 33.5}
+[199/578] IXI228-Guys-0822 ok {'dice': 0.972, 'ncc': 0.504, 'native_brain_ml': 1275.4, 'seconds': 33.9}
+[200/578] IXI231-IOP-0866 ERROR
+Traceback (most recent call last):
+  File "D:\IXI\code\preprocess.py", line 87, in process_one
+    n4 = ants.n4_bias_field_correction(den, mask=mask, shrink_factor=4,
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\IXI\env\Lib\site-packages\ants\ops\bias_correction.py", line 276, in n4_bias_field_correction
+    libfn(processed_args)
+RuntimeError: D:\a\ANTsPy\ANTsPy\itksource\Modules\Core\Common\include\itkImageSink.hxx:241:
+ITK ERROR: LabelStatisticsImageFilter(00000122087269C0): Inputs do not occupy the same physical space! 
+InputImage Direction: -9.9774962e-01 9.1227926e-03 6.6426486e-02
+-2.3862450e-06 -9.9070549e-01 1.3602436e-01
+6.7050010e-02 1.3571810e-01 9.8847605e-01
+, InputImagePrimary Direction: -9.9774964e-01 9.1251957e-03 6.6426480e-02
+0.0000000e+00 -9.9070549e-01 1.3602436e-01
+6.7049677e-02 1.3571792e-01 9.8847605e-01
+
+	Tolerance: 1.0000000e-06
+
+
+[201/578] IXI232-IOP-0898 ERROR
+Traceback (most recent call last):
+  File "D:\IXI\code\preprocess.py", line 87, in process_one
+    n4 = ants.n4_bias_field_correction(den, mask=mask, shrink_factor=4,
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\IXI\env\Lib\site-packages\ants\ops\bias_correction.py", line 276, in n4_bias_field_correction
+    libfn(processed_args)
+RuntimeError: D:\a\ANTsPy\ANTsPy\itksource\Modules\Core\Common\include\itkImageSink.hxx:241:
+ITK ERROR: LabelStatisticsImageFilter(00000122087280E0): Inputs do not occupy the same physical space! 
+InputImage Direction: -9.9946370e-01 2.6624413e-03 3.2637781e-02
+7.3006762e-06 -9.9667110e-01 8.1527458e-02
+3.2746198e-02 8.1483981e-02 9.9613656e-01
+, InputImagePrimary Direction: -9.9946368e-01 2.6551201e-03 3.2637777e-02
+0.0000000e+00 -9.9667110e-01 8.1527450e-02
+3.2746789e-02 8.1484207e-02 9.9613656e-01
+
+	Tolerance: 1.0000000e-06
+
+
+[202/578] IXI233-IOP-0875 ERROR
+Traceback (most recent call last):
+  File "D:\IXI\code\preprocess.py", line 87, in process_one
+    n4 = ants.n4_bias_field_correction(den, mask=mask, shrink_factor=4,
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\IXI\env\Lib\site-packages\ants\ops\bias_correction.py", line 276, in n4_bias_field_correction
+    libfn(processed_args)
+RuntimeError: D:\a\ANTsPy\ANTsPy\itksource\Modules\Core\Common\include\itkImageSink.hxx:241:
+ITK ERROR: LabelStatisticsImageFilter(00000122087277A0): Inputs do not occupy the same physical space! 
+InputImage Direction: -9.9993275e-01 -2.1246183e-04 1.1595072e-02
+1.1580365e-06 -9.9983399e-01 -1.8220552e-02
+1.1597019e-02 -1.8219312e-02 9.9976676e-01
+, InputImagePrimary Direction: -9.9993275e-01 -2.1362000e-04 1.1595072e-02
+0.0000000e+00 -9.9983399e-01 -1.8220552e-02
+1.1596997e-02 -1.8219300e-02 9.9976676e-01
+
+	Tolerance: 1.0000000e-06
+
+
+[203/578] IXI234-IOP-0870 ERROR
+Traceback (most recent call last):
+  File "D:\IXI\code\preprocess.py", line 87, in process_one
+    n4 = ants.n4_bias_field_correction(den, mask=mask, shrink_factor=4,
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\IXI\env\Lib\site-packages\ants\ops\bias_correction.py", line 276, in n4_bias_field_correction
+    libfn(processed_args)
+RuntimeError: D:\a\ANTsPy\ANTsPy\itksource\Modules\Core\Common\include\itkImageSink.hxx:241:
+ITK ERROR: LabelStatisticsImageFilter(00000122087254F0): Inputs do not occupy the same physical space! 
+InputImage Direction: -9.9971005e-01 4.0404879e-06 2.4079504e-02
+4.0416597e-06 -9.9999994e-01 3.3559567e-04
+2.4079500e-02 3.3559569e-04 9.9970999e-01
+, InputImagePrimary Direction: -9.9971005e-01 0.0000000e+00 2.4079500e-02
+0.0000000e+00 -9.9999994e-01 3.3559566e-04
+2.4079500e-02 3.3569299e-04 9.9970999e-01
+
+	Tolerance: 1.0000000e-06
+
+
+[204/578] IXI229-Guys-0980 ok {'dice': 0.9686, 'ncc': 0.4093, 'native_brain_ml': 1550.7, 'seconds': 35.9}
+[205/578] IXI230-IOP-0869 ok {'dice': 0.9571, 'ncc': 0.4215, 'native_brain_ml': 1311.8, 'seconds': 36.0}
+[206/578] IXI238-IOP-0883 ERROR
+Traceback (most recent call last):
+  File "D:\IXI\code\preprocess.py", line 87, in process_one
+    n4 = ants.n4_bias_field_correction(den, mask=mask, shrink_factor=4,
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\IXI\env\Lib\site-packages\ants\ops\bias_correction.py", line 276, in n4_bias_field_correction
+    libfn(processed_args)
+RuntimeError: D:\a\ANTsPy\ANTsPy\itksource\Modules\Core\Common\include\itkImageSink.hxx:241:
+ITK ERROR: LabelStatisticsImageFilter(000001C278CC33D0): Inputs do not occupy the same physical space! 
+InputImage Direction: -9.9886897e-01 1.0345639e-03 4.7536504e-02
+-3.1085589e-06 -9.9976468e-01 2.1693124e-02
+4.7547767e-02 2.1668442e-02 9.9863391e-01
+, InputImagePrimary Direction: -9.9886897e-01 1.0376697e-03 4.7536509e-02
+0.0000000e+00 -9.9976468e-01 2.1693125e-02
+4.7547696e-02 2.1668294e-02 9.9863391e-01
+
+	Tolerance: 1.0000000e-06
+
+
+[207/578] IXI236-Guys-0817 ok {'dice': 0.9665, 'ncc': 0.5048, 'native_brain_ml': 1536.3, 'seconds': 36.7}
+[208/578] IXI237-Guys-1049 ok {'dice': 0.9645, 'ncc': 0.3854, 'native_brain_ml': 1128.8, 'seconds': 31.9}
+[209/578] IXI239-HH-2296 ok {'dice': 0.9607, 'ncc': 0.4738, 'native_brain_ml': 1276.0, 'seconds': 33.6}
+[210/578] IXI240-Guys-0834 ok {'dice': 0.9669, 'ncc': 0.4716, 'native_brain_ml': 1357.5, 'seconds': 32.9}
+[211/578] IXI241-Guys-0833 ok {'dice': 0.9638, 'ncc': 0.4696, 'native_brain_ml': 1643.2, 'seconds': 38.5}
+[212/578] IXI242-HH-1722 ok {'dice': 0.9617, 'ncc': 0.4876, 'native_brain_ml': 1355.6, 'seconds': 36.4}
+[213/578] IXI244-Guys-0841 ok {'dice': 0.9647, 'ncc': 0.5014, 'native_brain_ml': 1245.7, 'seconds': 33.8}
+[214/578] IXI246-Guys-0840 ok {'dice': 0.9681, 'ncc': 0.5208, 'native_brain_ml': 1331.8, 'seconds': 35.9}
+[215/578] IXI247-Guys-0838 ok {'dice': 0.9708, 'ncc': 0.5214, 'native_brain_ml': 1393.1, 'seconds': 35.9}
+[216/578] IXI248-HH-1972 ok {'dice': 0.9673, 'ncc': 0.528, 'native_brain_ml': 1219.5, 'seconds': 34.7}
+[217/578] IXI249-Guys-1072 ok {'dice': 0.9614, 'ncc': 0.4703, 'native_brain_ml': 1224.9, 'seconds': 32.8}
+[218/578] IXI250-Guys-0836 ok {'dice': 0.9661, 'ncc': 0.4445, 'native_brain_ml': 1372.4, 'seconds': 34.7}
+[219/578] IXI251-Guys-1055 ok {'dice': 0.9638, 'ncc': 0.4002, 'native_brain_ml': 1229.7, 'seconds': 32.5}
+[220/578] IXI252-HH-1693 ok {'dice': 0.9701, 'ncc': 0.4658, 'native_brain_ml': 1194.3, 'seconds': 35.5}
+[221/578] IXI253-HH-1694 ok {'dice': 0.9662, 'ncc': 0.4788, 'native_brain_ml': 1530.4, 'seconds': 38.0}
+[222/578] IXI254-HH-1705 ok {'dice': 0.9657, 'ncc': 0.5348, 'native_brain_ml': 1340.8, 'seconds': 34.7}
+[223/578] IXI255-HH-1882 ok {'dice': 0.9679, 'ncc': 0.5279, 'native_brain_ml': 1311.1, 'seconds': 35.3}
+[224/578] IXI257-HH-1724 ok {'dice': 0.9608, 'ncc': 0.4183, 'native_brain_ml': 1334.1, 'seconds': 34.5}
+[225/578] IXI256-HH-1723 ok {'dice': 0.9586, 'ncc': 0.4466, 'native_brain_ml': 1652.4, 'seconds': 39.9}
+[226/578] IXI258-HH-1769 ok {'dice': 0.9631, 'ncc': 0.452, 'native_brain_ml': 1284.1, 'seconds': 35.1}
+[227/578] IXI259-HH-1804 ok {'dice': 0.9645, 'ncc': 0.5125, 'native_brain_ml': 1133.8, 'seconds': 32.2}
+[228/578] IXI260-HH-1805 ok {'dice': 0.9652, 'ncc': 0.4314, 'native_brain_ml': 1446.4, 'seconds': 38.2}
+[229/578] IXI261-HH-1704 ok {'dice': 0.9631, 'ncc': 0.4578, 'native_brain_ml': 1390.7, 'seconds': 36.3}
+[230/578] IXI262-HH-1861 ok {'dice': 0.9679, 'ncc': 0.5209, 'native_brain_ml': 1441.3, 'seconds': 37.2}
+[231/578] IXI263-HH-1684 ok {'dice': 0.9631, 'ncc': 0.4861, 'native_brain_ml': 1348.0, 'seconds': 35.2}
+[232/578] IXI264-Guys-0854 ok {'dice': 0.9671, 'ncc': 0.4789, 'native_brain_ml': 1307.4, 'seconds': 34.3}
+[233/578] IXI265-Guys-0845 ok {'dice': 0.965, 'ncc': 0.454, 'native_brain_ml': 1472.6, 'seconds': 37.2}
+[234/578] IXI266-Guys-0853 ok {'dice': 0.9594, 'ncc': 0.4429, 'native_brain_ml': 1269.5, 'seconds': 37.3}
+[235/578] IXI267-HH-1772 ok {'dice': 0.9696, 'ncc': 0.511, 'native_brain_ml': 1496.8, 'seconds': 38.7}
+[236/578] IXI268-Guys-0858 ok {'dice': 0.9674, 'ncc': 0.4978, 'native_brain_ml': 1513.7, 'seconds': 37.5}
+[237/578] IXI269-Guys-0839 ok {'dice': 0.9657, 'ncc': 0.4739, 'native_brain_ml': 1604.3, 'seconds': 38.0}
+[238/578] IXI270-Guys-0847 ok {'dice': 0.9683, 'ncc': 0.4025, 'native_brain_ml': 1425.1, 'seconds': 37.2}
+[239/578] IXI274-HH-2294 ok {'dice': 0.9649, 'ncc': 0.4548, 'native_brain_ml': 1201.5, 'seconds': 33.2}
+[240/578] IXI275-HH-1803 ok {'dice': 0.9623, 'ncc': 0.5021, 'native_brain_ml': 1574.3, 'seconds': 39.0}
+[241/578] IXI276-HH-1840 ok {'dice': 0.9594, 'ncc': 0.4391, 'native_brain_ml': 1513.4, 'seconds': 36.8}
+[242/578] IXI277-HH-1770 ok {'dice': 0.9641, 'ncc': 0.5046, 'native_brain_ml': 1265.4, 'seconds': 35.7}
+[243/578] IXI278-HH-1771 ok {'dice': 0.9602, 'ncc': 0.4249, 'native_brain_ml': 1609.3, 'seconds': 38.5}
+[244/578] IXI279-Guys-1044 ok {'dice': 0.9696, 'ncc': 0.4653, 'native_brain_ml': 1406.3, 'seconds': 35.4}
+[245/578] IXI280-HH-1860 ok {'dice': 0.9638, 'ncc': 0.4825, 'native_brain_ml': 1243.1, 'seconds': 35.8}
+[246/578] IXI282-HH-2025 ok {'dice': 0.9594, 'ncc': 0.4904, 'native_brain_ml': 1439.9, 'seconds': 35.5}
+[247/578] IXI284-HH-2354 ok {'dice': 0.9683, 'ncc': 0.497, 'native_brain_ml': 1276.3, 'seconds': 34.8}
+[248/578] IXI285-Guys-0857 ok {'dice': 0.9689, 'ncc': 0.4568, 'native_brain_ml': 1510.8, 'seconds': 36.1}
+[249/578] IXI286-Guys-0859 ok {'dice': 0.9684, 'ncc': 0.4405, 'native_brain_ml': 1565.3, 'seconds': 37.8}
+[250/578] IXI287-Guys-0863 ok {'dice': 0.9637, 'ncc': 0.4494, 'native_brain_ml': 1279.0, 'seconds': 31.0}
+[251/578] IXI288-Guys-0879 ok {'dice': 0.9681, 'ncc': 0.4319, 'native_brain_ml': 1374.3, 'seconds': 35.0}
+[252/578] IXI289-Guys-0864 ok {'dice': 0.967, 'ncc': 0.4719, 'native_brain_ml': 1420.6, 'seconds': 31.8}
+[253/578] IXI290-IOP-0874 ok {'dice': 0.9668, 'ncc': 0.4789, 'native_brain_ml': 1275.9, 'seconds': 34.9}
+[254/578] IXI293-IOP-0876 ERROR
+Traceback (most recent call last):
+  File "D:\IXI\code\preprocess.py", line 87, in process_one
+    n4 = ants.n4_bias_field_correction(den, mask=mask, shrink_factor=4,
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\IXI\env\Lib\site-packages\ants\ops\bias_correction.py", line 276, in n4_bias_field_correction
+    libfn(processed_args)
+RuntimeError: D:\a\ANTsPy\ANTsPy\itksource\Modules\Core\Common\include\itkImageSink.hxx:241:
+ITK ERROR: LabelStatisticsImageFilter(0000021F434377C0): Inputs do not occupy the same physical space! 
+InputImage Direction: -9.9993931e-01 -5.1394037e-04 1.1005435e-02
+4.8536229e-06 -9.9893184e-01 -4.6207906e-02
+1.1017428e-02 -4.6205040e-02 9.9887122e-01
+, InputImagePrimary Direction: -9.9993931e-01 -5.1879893e-04 1.1005436e-02
+0.0000000e+00 -9.9893184e-01 -4.6207906e-02
+1.1017203e-02 -4.6204992e-02 9.9887122e-01
+
+	Tolerance: 1.0000000e-06
+
+
+[255/578] IXI291-IOP-0882 ok {'dice': 0.96, 'ncc': 0.4755, 'native_brain_ml': 1392.7, 'seconds': 37.0}
+[256/578] IXI292-IOP-0877 ok {'dice': 0.9577, 'ncc': 0.4281, 'native_brain_ml': 1356.4, 'seconds': 36.6}
+[257/578] IXI294-IOP-0868 ok {'dice': 0.9619, 'ncc': 0.4669, 'native_brain_ml': 1235.2, 'seconds': 35.4}
+[258/578] IXI295-HH-1814 ok {'dice': 0.962, 'ncc': 0.4519, 'native_brain_ml': 1145.6, 'seconds': 35.5}
+[259/578] IXI296-HH-1970 ok {'dice': 0.9667, 'ncc': 0.5307, 'native_brain_ml': 1231.8, 'seconds': 34.9}
+[260/578] IXI297-Guys-0886 ok {'dice': 0.9679, 'ncc': 0.4791, 'native_brain_ml': 1451.7, 'seconds': 38.2}
+[261/578] IXI298-Guys-0861 ok {'dice': 0.9684, 'ncc': 0.4938, 'native_brain_ml': 1377.8, 'seconds': 35.0}
+[262/578] IXI299-Guys-0893 ok {'dice': 0.9648, 'ncc': 0.4765, 'native_brain_ml': 1360.3, 'seconds': 34.7}
+[263/578] IXI303-IOP-0968 ERROR
+Traceback (most recent call last):
+  File "D:\IXI\code\preprocess.py", line 87, in process_one
+    n4 = ants.n4_bias_field_correction(den, mask=mask, shrink_factor=4,
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\IXI\env\Lib\site-packages\ants\ops\bias_correction.py", line 276, in n4_bias_field_correction
+    libfn(processed_args)
+RuntimeError: D:\a\ANTsPy\ANTsPy\itksource\Modules\Core\Common\include\itkImageSink.hxx:241:
+ITK ERROR: LabelStatisticsImageFilter(000001C278CC33D0): Inputs do not occupy the same physical space! 
+InputImage Direction: -9.9994867e-01 2.4313459e-04 1.0129403e-02
+-1.0032941e-06 -9.9971443e-01 2.3896955e-02
+1.0132320e-02 2.3895721e-02 9.9966311e-01
+, InputImagePrimary Direction: -9.9994867e-01 2.4413810e-04 1.0129403e-02
+0.0000000e+00 -9.9971443e-01 2.3896958e-02
+1.0132296e-02 2.3895709e-02 9.9966311e-01
+
+	Tolerance: 1.0000000e-06
+
+
+[264/578] IXI300-Guys-0880 ok {'dice': 0.9651, 'ncc': 0.4749, 'native_brain_ml': 1626.3, 'seconds': 38.5}
+[265/578] IXI302-HH-1883 ok {'dice': 0.9672, 'ncc': 0.513, 'native_brain_ml': 1362.4, 'seconds': 35.4}
+[266/578] IXI304-Guys-0862 ok {'dice': 0.967, 'ncc': 0.5174, 'native_brain_ml': 1258.7, 'seconds': 33.7}
+[267/578] IXI305-IOP-0871 ok {'dice': 0.9658, 'ncc': 0.4693, 'native_brain_ml': 1209.1, 'seconds': 33.2}
+[268/578] IXI306-IOP-0867 ok {'dice': 0.9628, 'ncc': 0.4925, 'native_brain_ml': 1422.2, 'seconds': 36.4}
+[269/578] IXI310-IOP-0890 ERROR
+Traceback (most recent call last):
+  File "D:\IXI\code\preprocess.py", line 87, in process_one
+    n4 = ants.n4_bias_field_correction(den, mask=mask, shrink_factor=4,
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\IXI\env\Lib\site-packages\ants\ops\bias_correction.py", line 276, in n4_bias_field_correction
+    libfn(processed_args)
+RuntimeError: D:\a\ANTsPy\ANTsPy\itksource\Modules\Core\Common\include\itkImageSink.hxx:241:
+ITK ERROR: LabelStatisticsImageFilter(0000012208726C10): Inputs do not occupy the same physical space! 
+InputImage Direction: -9.9860254e-01 5.2837643e-02 1.0738195e-03
+-5.2848245e-02 -9.9832008e-01 -2.3750328e-02
+-1.8289597e-04 -2.3773888e-02 9.9971734e-01
+, InputImagePrimary Direction: -9.9860200e-01 5.2827480e-02 1.0738194e-03
+-5.2858400e-02 -9.9832062e-01 -2.3750330e-02
+-1.8313800e-04 -2.3773891e-02 9.9971734e-01
+
+	Tolerance: 1.0000000e-06
+
+
+[270/578] IXI307-IOP-0872 ok {'dice': 0.9621, 'ncc': 0.4831, 'native_brain_ml': 1370.8, 'seconds': 37.3}
+[271/578] IXI311-Guys-0885 ok {'dice': 0.9709, 'ncc': 0.4555, 'native_brain_ml': 1464.4, 'seconds': 33.1}
+[272/578] IXI308-Guys-0884 ok {'dice': 0.9689, 'ncc': 0.4678, 'native_brain_ml': 1769.0, 'seconds': 40.0}
+[273/578] IXI314-IOP-0889 ERROR
+Traceback (most recent call last):
+  File "D:\IXI\code\preprocess.py", line 87, in process_one
+    n4 = ants.n4_bias_field_correction(den, mask=mask, shrink_factor=4,
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\IXI\env\Lib\site-packages\ants\ops\bias_correction.py", line 276, in n4_bias_field_correction
+    libfn(processed_args)
+RuntimeError: D:\a\ANTsPy\ANTsPy\itksource\Modules\Core\Common\include\itkImageSink.hxx:241:
+ITK ERROR: LabelStatisticsImageFilter(0000021F43437C60): Inputs do not occupy the same physical space! 
+InputImage Direction: -9.9973310e-01 2.2005983e-03 2.2997343e-02
+3.2552235e-06 -9.9543956e-01 9.5394360e-02
+2.3102391e-02 9.5368981e-02 9.9517387e-01
+, InputImagePrimary Direction: -9.9973310e-01 2.1973291e-03 2.2997343e-02
+0.0000000e+00 -9.9543956e-01 9.5394366e-02
+2.3102701e-02 9.5369058e-02 9.9517387e-01
+
+	Tolerance: 1.0000000e-06
+
+
+[274/578] IXI312-Guys-0887 ok {'dice': 0.9672, 'ncc': 0.4587, 'native_brain_ml': 1273.5, 'seconds': 34.6}
+[275/578] IXI313-HH-2241 ok {'dice': 0.9658, 'ncc': 0.452, 'native_brain_ml': 1658.4, 'seconds': 39.3}
+[276/578] IXI315-IOP-0888 ok {'dice': 0.9622, 'ncc': 0.4341, 'native_brain_ml': 1469.6, 'seconds': 39.3}
+[277/578] IXI316-HH-1862 ok {'dice': 0.9682, 'ncc': 0.4738, 'native_brain_ml': 1469.7, 'seconds': 37.1}
+[278/578] IXI317-Guys-0896 ok {'dice': 0.9642, 'ncc': 0.4041, 'native_brain_ml': 1495.5, 'seconds': 37.6}
+[279/578] IXI318-Guys-0895 ok {'dice': 0.9643, 'ncc': 0.4387, 'native_brain_ml': 1722.0, 'seconds': 39.6}
+[280/578] IXI319-Guys-0901 ok {'dice': 0.9661, 'ncc': 0.4474, 'native_brain_ml': 1486.5, 'seconds': 35.4}
+[281/578] IXI322-IOP-0891 ERROR
+Traceback (most recent call last):
+  File "D:\IXI\code\preprocess.py", line 87, in process_one
+    n4 = ants.n4_bias_field_correction(den, mask=mask, shrink_factor=4,
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\IXI\env\Lib\site-packages\ants\ops\bias_correction.py", line 276, in n4_bias_field_correction
+    libfn(processed_args)
+RuntimeError: D:\a\ANTsPy\ANTsPy\itksource\Modules\Core\Common\include\itkImageSink.hxx:241:
+ITK ERROR: LabelStatisticsImageFilter(000001C278CC6460): Inputs do not occupy the same physical space! 
+InputImage Direction: -9.9994490e-01 -1.6236873e-03 1.0371101e-02
+-6.1611751e-06 -9.8787451e-01 -1.5525452e-01
+1.0497430e-02 -1.5524601e-01 9.8782006e-01
+, InputImagePrimary Direction: -9.9994489e-01 -1.6174508e-03 1.0371100e-02
+0.0000000e+00 -9.8787451e-01 -1.5525451e-01
+1.0498399e-02 -1.5524608e-01 9.8782006e-01
+
+	Tolerance: 1.0000000e-06
+
+
+[282/578] IXI320-Guys-0902 ok {'dice': 0.9603, 'ncc': 0.4766, 'native_brain_ml': 1345.2, 'seconds': 35.5}
+[283/578] IXI321-Guys-0903 ok {'dice': 0.9676, 'ncc': 0.5105, 'native_brain_ml': 1294.4, 'seconds': 34.1}
+[284/578] IXI324-Guys-0922 ok {'dice': 0.967, 'ncc': 0.4688, 'native_brain_ml': 1585.6, 'seconds': 34.9}
+[285/578] IXI325-Guys-0911 ok {'dice': 0.9708, 'ncc': 0.511, 'native_brain_ml': 1376.7, 'seconds': 34.9}
+[286/578] IXI326-Guys-0907 ok {'dice': 0.9655, 'ncc': 0.4137, 'native_brain_ml': 1414.6, 'seconds': 33.6}
+[287/578] IXI327-HH-1999 ok {'dice': 0.9682, 'ncc': 0.4778, 'native_brain_ml': 1393.3, 'seconds': 35.1}
+[288/578] IXI328-HH-2295 ok {'dice': 0.9626, 'ncc': 0.4562, 'native_brain_ml': 1071.4, 'seconds': 32.2}
+[289/578] IXI329-HH-1908 ok {'dice': 0.9707, 'ncc': 0.4867, 'native_brain_ml': 1211.5, 'seconds': 33.2}
+[290/578] IXI330-Guys-0881 ok {'dice': 0.9622, 'ncc': 0.4912, 'native_brain_ml': 1522.6, 'seconds': 38.1}
+[291/578] IXI333-IOP-0926 ERROR
+Traceback (most recent call last):
+  File "D:\IXI\code\preprocess.py", line 87, in process_one
+    n4 = ants.n4_bias_field_correction(den, mask=mask, shrink_factor=4,
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\IXI\env\Lib\site-packages\ants\ops\bias_correction.py", line 276, in n4_bias_field_correction
+    libfn(processed_args)
+RuntimeError: D:\a\ANTsPy\ANTsPy\itksource\Modules\Core\Common\include\itkImageSink.hxx:241:
+ITK ERROR: LabelStatisticsImageFilter(000001C278CC3180): Inputs do not occupy the same physical space! 
+InputImage Direction: -9.9994098e-01 8.2084065e-04 -1.0833783e-02
+-3.1264244e-06 -9.9716370e-01 -7.5263279e-02
+-1.0864835e-02 -7.5258811e-02 9.9710484e-01
+, InputImagePrimary Direction: -9.9994098e-01 8.2397575e-04 -1.0833785e-02
+0.0000000e+00 -9.9716370e-01 -7.5263285e-02
+-1.0864600e-02 -7.5258775e-02 9.9710484e-01
+
+	Tolerance: 1.0000000e-06
+
+
+[292/578] IXI331-IOP-0892 ok {'dice': 0.9621, 'ncc': 0.4834, 'native_brain_ml': 1461.0, 'seconds': 35.3}
+[293/578] IXI332-IOP-1134 ok {'dice': 0.9644, 'ncc': 0.447, 'native_brain_ml': 1371.3, 'seconds': 34.4}
+[294/578] IXI334-HH-1907 ok {'dice': 0.9605, 'ncc': 0.4857, 'native_brain_ml': 1329.6, 'seconds': 35.7}
+[295/578] IXI337-IOP-0929 ERROR
+Traceback (most recent call last):
+  File "D:\IXI\code\preprocess.py", line 87, in process_one
+    n4 = ants.n4_bias_field_correction(den, mask=mask, shrink_factor=4,
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\IXI\env\Lib\site-packages\ants\ops\bias_correction.py", line 276, in n4_bias_field_correction
+    libfn(processed_args)
+RuntimeError: D:\a\ANTsPy\ANTsPy\itksource\Modules\Core\Common\include\itkImageSink.hxx:241:
+ITK ERROR: LabelStatisticsImageFilter(000001C278CC2CE0): Inputs do not occupy the same physical space! 
+InputImage Direction: -9.9859235e-01 4.7650073e-03 -5.2826188e-02
+4.0277100e-06 -9.9594968e-01 -8.9912402e-02
+-5.3040659e-02 -8.9786053e-02 9.9454771e-01
+, InputImagePrimary Direction: -9.9859233e-01 4.7609686e-03 -5.2826187e-02
+0.0000000e+00 -9.9594968e-01 -8.9912411e-02
+-5.3041019e-02 -8.9786267e-02 9.9454771e-01
+
+	Tolerance: 1.0000000e-06
+
+
+[296/578] IXI335-HH-1906 ok {'dice': 0.9625, 'ncc': 0.4436, 'native_brain_ml': 1587.0, 'seconds': 35.2}
+[297/578] IXI340-IOP-0915 ERROR
+Traceback (most recent call last):
+  File "D:\IXI\code\preprocess.py", line 87, in process_one
+    n4 = ants.n4_bias_field_correction(den, mask=mask, shrink_factor=4,
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\IXI\env\Lib\site-packages\ants\ops\bias_correction.py", line 276, in n4_bias_field_correction
+    libfn(processed_args)
+RuntimeError: D:\a\ANTsPy\ANTsPy\itksource\Modules\Core\Common\include\itkImageSink.hxx:241:
+ITK ERROR: LabelStatisticsImageFilter(00000122087269C0): Inputs do not occupy the same physical space! 
+InputImage Direction: -9.9994803e-01 -1.0191177e-02 -2.9055278e-04
+1.0195318e-02 -9.9954172e-01 -2.8502810e-02
+5.7565609e-08 -2.8504290e-02 9.9959367e-01
+, InputImagePrimary Direction: -9.9994805e-01 -1.0193197e-02 -2.9055280e-04
+1.0193301e-02 -9.9954170e-01 -2.8502810e-02
+0.0000000e+00 -2.8504293e-02 9.9959367e-01
+
+	Tolerance: 1.0000000e-06
+
+
+[298/578] IXI336-Guys-0904 ok {'dice': 0.9696, 'ncc': 0.4567, 'native_brain_ml': 1742.9, 'seconds': 36.6}
+[299/578] IXI338-HH-1971 ok {'dice': 0.9639, 'ncc': 0.4974, 'native_brain_ml': 1238.0, 'seconds': 32.0}
+[300/578] IXI341-Guys-0906 ok {'dice': 0.9684, 'ncc': 0.4414, 'native_brain_ml': 1618.1, 'seconds': 38.6}
+[301/578] IXI345-IOP-0928 ERROR
+Traceback (most recent call last):
+  File "D:\IXI\code\preprocess.py", line 87, in process_one
+    n4 = ants.n4_bias_field_correction(den, mask=mask, shrink_factor=4,
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\IXI\env\Lib\site-packages\ants\ops\bias_correction.py", line 276, in n4_bias_field_correction
+    libfn(processed_args)
+RuntimeError: D:\a\ANTsPy\ANTsPy\itksource\Modules\Core\Common\include\itkImageSink.hxx:241:
+ITK ERROR: LabelStatisticsImageFilter(0000012208725BE0): Inputs do not occupy the same physical space! 
+InputImage Direction: -9.9845459e-01 1.1175255e-02 5.4438472e-02
+5.3553877e-06 -9.7955363e-01 2.0118322e-01
+5.5573677e-02 2.0087261e-01 9.7803976e-01
+, InputImagePrimary Direction: -9.9845453e-01 1.1169796e-02 5.4438472e-02
+0.0000000e+00 -9.7955362e-01 2.0118323e-01
+5.5574774e-02 2.0087293e-01 9.7803975e-01
+
+	Tolerance: 1.0000000e-06
+
+
+[302/578] IXI347-IOP-0927 ERROR
+Traceback (most recent call last):
+  File "D:\IXI\code\preprocess.py", line 87, in process_one
+    n4 = ants.n4_bias_field_correction(den, mask=mask, shrink_factor=4,
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\IXI\env\Lib\site-packages\ants\ops\bias_correction.py", line 276, in n4_bias_field_correction
+    libfn(processed_args)
+RuntimeError: D:\a\ANTsPy\ANTsPy\itksource\Modules\Core\Common\include\itkImageSink.hxx:241:
+ITK ERROR: LabelStatisticsImageFilter(0000012208728580): Inputs do not occupy the same physical space! 
+InputImage Direction: -9.9995242e-01 6.4536654e-04 9.7334084e-03
+-1.2468132e-03 -9.9808076e-01 -6.1913139e-02
+9.6747717e-03 -6.1922333e-02 9.9803408e-01
+, InputImagePrimary Direction: -9.9995242e-01 6.4087086e-04 9.7334092e-03
+-1.2513005e-03 -9.9808077e-01 -6.1913139e-02
+9.6744935e-03 -6.1922286e-02 9.9803408e-01
+
+	Tolerance: 1.0000000e-06
+
+
+[303/578] IXI342-Guys-0909 ok {'dice': 0.972, 'ncc': 0.472, 'native_brain_ml': 1623.3, 'seconds': 39.2}
+[304/578] IXI344-Guys-0905 ok {'dice': 0.9605, 'ncc': 0.4251, 'native_brain_ml': 1307.1, 'seconds': 34.3}
+[305/578] IXI350-Guys-0908 ok {'dice': 0.9726, 'ncc': 0.4668, 'native_brain_ml': 1674.3, 'seconds': 35.4}
+[306/578] IXI348-Guys-0910 ok {'dice': 0.9582, 'ncc': 0.4863, 'native_brain_ml': 1296.2, 'seconds': 36.5}
+[307/578] IXI351-Guys-0914 ok {'dice': 0.9666, 'ncc': 0.5066, 'native_brain_ml': 1283.6, 'seconds': 34.1}
+[308/578] IXI354-HH-2024 ok {'dice': 0.9676, 'ncc': 0.5038, 'native_brain_ml': 1375.7, 'seconds': 33.3}
+[309/578] IXI353-HH-1996 ok {'dice': 0.9634, 'ncc': 0.487, 'native_brain_ml': 1230.6, 'seconds': 34.2}
+[310/578] IXI356-HH-2049 ok {'dice': 0.9679, 'ncc': 0.4979, 'native_brain_ml': 1254.2, 'seconds': 35.2}
+[311/578] IXI358-Guys-0919 ok {'dice': 0.9659, 'ncc': 0.4559, 'native_brain_ml': 1353.6, 'seconds': 33.5}
+[312/578] IXI357-HH-2076 ok {'dice': 0.9636, 'ncc': 0.4949, 'native_brain_ml': 1352.7, 'seconds': 35.8}
+[313/578] IXI359-Guys-0918 ok {'dice': 0.9704, 'ncc': 0.491, 'native_brain_ml': 1354.5, 'seconds': 35.9}
+[314/578] IXI360-Guys-0912 ok {'dice': 0.9676, 'ncc': 0.4786, 'native_brain_ml': 1375.3, 'seconds': 34.7}
+[315/578] IXI361-Guys-0913 ok {'dice': 0.9663, 'ncc': 0.4658, 'native_brain_ml': 1530.1, 'seconds': 37.4}
+[316/578] IXI362-HH-2051 ok {'dice': 0.9625, 'ncc': 0.4902, 'native_brain_ml': 1311.2, 'seconds': 35.7}
+[317/578] IXI363-HH-2050 ok {'dice': 0.9678, 'ncc': 0.4849, 'native_brain_ml': 1254.9, 'seconds': 33.3}
+[318/578] IXI364-Guys-0920 ok {'dice': 0.9698, 'ncc': 0.4759, 'native_brain_ml': 1315.7, 'seconds': 37.6}
+[319/578] IXI365-Guys-0923 ok {'dice': 0.9624, 'ncc': 0.4273, 'native_brain_ml': 1432.0, 'seconds': 34.7}
+[320/578] IXI367-Guys-0917 ok {'dice': 0.9633, 'ncc': 0.3802, 'native_brain_ml': 1509.8, 'seconds': 37.6}
+[321/578] IXI368-Guys-0916 ok {'dice': 0.9673, 'ncc': 0.4807, 'native_brain_ml': 1349.2, 'seconds': 35.7}
+[322/578] IXI371-IOP-0970 ERROR
+Traceback (most recent call last):
+  File "D:\IXI\code\preprocess.py", line 87, in process_one
+    n4 = ants.n4_bias_field_correction(den, mask=mask, shrink_factor=4,
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\IXI\env\Lib\site-packages\ants\ops\bias_correction.py", line 276, in n4_bias_field_correction
+    libfn(processed_args)
+RuntimeError: D:\a\ANTsPy\ANTsPy\itksource\Modules\Core\Common\include\itkImageSink.hxx:241:
+ITK ERROR: LabelStatisticsImageFilter(00000122087269C0): Inputs do not occupy the same physical space! 
+InputImage Direction: -9.9970237e-01 -2.8452530e-03 2.4229593e-02
+-1.8990428e-03 -9.8108631e-01 -1.9356150e-01
+2.4322057e-02 -1.9354987e-01 9.8078890e-01
+, InputImagePrimary Direction: -9.9970235e-01 -2.8382510e-03 2.4229593e-02
+-1.8921708e-03 -9.8108630e-01 -1.9356149e-01
+2.4323410e-02 -1.9355006e-01 9.8078891e-01
+
+	Tolerance: 1.0000000e-06
+
+
+[323/578] IXI369-Guys-0924 ok {'dice': 0.9662, 'ncc': 0.4713, 'native_brain_ml': 1362.9, 'seconds': 34.1}
+[324/578] IXI372-IOP-0971 ERROR
+Traceback (most recent call last):
+  File "D:\IXI\code\preprocess.py", line 87, in process_one
+    n4 = ants.n4_bias_field_correction(den, mask=mask, shrink_factor=4,
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\IXI\env\Lib\site-packages\ants\ops\bias_correction.py", line 276, in n4_bias_field_correction
+    libfn(processed_args)
+RuntimeError: D:\a\ANTsPy\ANTsPy\itksource\Modules\Core\Common\include\itkImageSink.hxx:241:
+ITK ERROR: LabelStatisticsImageFilter(0000012208725050): Inputs do not occupy the same physical space! 
+InputImage Direction: -9.9977439e-01 -4.9182092e-04 2.1234832e-02
+-3.5377980e-06 -9.9972802e-01 -2.3321311e-02
+2.1240525e-02 -2.3316127e-02 9.9950248e-01
+, InputImagePrimary Direction: -9.9977439e-01 -4.8828302e-04 2.1234832e-02
+0.0000000e+00 -9.9972802e-01 -2.3321312e-02
+2.1240609e-02 -2.3316200e-02 9.9950248e-01
+
+	Tolerance: 1.0000000e-06
+
+
+[325/578] IXI370-Guys-0921 ok {'dice': 0.965, 'ncc': 0.4426, 'native_brain_ml': 1343.7, 'seconds': 32.9}
+[326/578] IXI373-IOP-0967 ok {'dice': 0.9553, 'ncc': 0.4338, 'native_brain_ml': 1125.0, 'seconds': 34.7}
+[327/578] IXI375-Guys-0925 ok {'dice': 0.9687, 'ncc': 0.475, 'native_brain_ml': 1141.1, 'seconds': 35.1}
+[328/578] IXI376-Guys-0938 ok {'dice': 0.9671, 'ncc': 0.4578, 'native_brain_ml': 1317.9, 'seconds': 32.9}
+[329/578] IXI377-Guys-0937 ok {'dice': 0.9681, 'ncc': 0.4553, 'native_brain_ml': 1269.5, 'seconds': 35.1}
+[330/578] IXI378-IOP-0972 ok {'dice': 0.9609, 'ncc': 0.5023, 'native_brain_ml': 1293.0, 'seconds': 36.1}
+[331/578] IXI379-Guys-0943 ok {'dice': 0.9673, 'ncc': 0.4796, 'native_brain_ml': 1106.0, 'seconds': 31.6}
+[332/578] IXI380-Guys-0944 ok {'dice': 0.968, 'ncc': 0.482, 'native_brain_ml': 1257.2, 'seconds': 33.4}
+[333/578] IXI381-Guys-1024 ok {'dice': 0.9706, 'ncc': 0.4875, 'native_brain_ml': 1183.2, 'seconds': 33.5}
+[334/578] IXI382-IOP-1135 ok {'dice': 0.9578, 'ncc': 0.4473, 'native_brain_ml': 1324.1, 'seconds': 36.9}
+[335/578] IXI383-HH-2099 ok {'dice': 0.9682, 'ncc': 0.4958, 'native_brain_ml': 1207.8, 'seconds': 35.3}
+[336/578] IXI384-HH-2100 ok {'dice': 0.9686, 'ncc': 0.4326, 'native_brain_ml': 1234.5, 'seconds': 34.0}
+[337/578] IXI385-HH-2078 ok {'dice': 0.9651, 'ncc': 0.4202, 'native_brain_ml': 1410.8, 'seconds': 34.8}
+[338/578] IXI386-HH-2077 ok {'dice': 0.9694, 'ncc': 0.5178, 'native_brain_ml': 1356.5, 'seconds': 34.7}
+[339/578] IXI387-HH-2101 ok {'dice': 0.9633, 'ncc': 0.4505, 'native_brain_ml': 1555.1, 'seconds': 38.4}
+[340/578] IXI388-IOP-0973 ok {'dice': 0.9677, 'ncc': 0.4488, 'native_brain_ml': 1627.5, 'seconds': 39.1}
+[341/578] IXI389-Guys-0930 ok {'dice': 0.9658, 'ncc': 0.5031, 'native_brain_ml': 1372.5, 'seconds': 34.9}
+[342/578] IXI390-Guys-0931 ok {'dice': 0.9604, 'ncc': 0.4735, 'native_brain_ml': 1261.0, 'seconds': 33.3}
+[343/578] IXI391-Guys-0934 ok {'dice': 0.9674, 'ncc': 0.4949, 'native_brain_ml': 1433.7, 'seconds': 36.2}
+[344/578] IXI393-Guys-0941 ok {'dice': 0.9663, 'ncc': 0.4792, 'native_brain_ml': 1304.6, 'seconds': 33.8}
+[345/578] IXI395-IOP-0969 ERROR
+Traceback (most recent call last):
+  File "D:\IXI\code\preprocess.py", line 87, in process_one
+    n4 = ants.n4_bias_field_correction(den, mask=mask, shrink_factor=4,
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\IXI\env\Lib\site-packages\ants\ops\bias_correction.py", line 276, in n4_bias_field_correction
+    libfn(processed_args)
+RuntimeError: D:\a\ANTsPy\ANTsPy\itksource\Modules\Core\Common\include\itkImageSink.hxx:241:
+ITK ERROR: LabelStatisticsImageFilter(00000122087254F0): Inputs do not occupy the same physical space! 
+InputImage Direction: -9.9999874e-01 -1.2075116e-04 1.5824390e-03
+1.3160886e-06 -9.9716403e-01 -7.5258907e-02
+1.5870388e-03 -7.5258806e-02 9.9716277e-01
+, InputImagePrimary Direction: -9.9999874e-01 -1.2207100e-04 1.5824391e-03
+0.0000000e+00 -9.9716403e-01 -7.5258901e-02
+1.5869396e-03 -7.5258806e-02 9.9716277e-01
+
+	Tolerance: 1.0000000e-06
+
+
+[346/578] IXI392-Guys-1064 ok {'dice': 0.9666, 'ncc': 0.4748, 'native_brain_ml': 1457.2, 'seconds': 37.3}
+[347/578] IXI394-Guys-0940 ok {'dice': 0.9667, 'ncc': 0.4865, 'native_brain_ml': 1640.8, 'seconds': 35.7}
+[348/578] IXI397-Guys-0953 ok {'dice': 0.9659, 'ncc': 0.5073, 'native_brain_ml': 1262.2, 'seconds': 36.1}
+[349/578] IXI396-HH-2115 ok {'dice': 0.9664, 'ncc': 0.4944, 'native_brain_ml': 1512.8, 'seconds': 37.3}
+[350/578] IXI398-Guys-0952 ok {'dice': 0.9549, 'ncc': 0.433, 'native_brain_ml': 1310.4, 'seconds': 33.7}
+[351/578] IXI399-Guys-0966 ok {'dice': 0.9665, 'ncc': 0.46, 'native_brain_ml': 1319.8, 'seconds': 35.7}
+[352/578] IXI400-Guys-0977 ok {'dice': 0.9671, 'ncc': 0.447, 'native_brain_ml': 1370.1, 'seconds': 35.9}
+[353/578] IXI401-Guys-0978 ok {'dice': 0.9714, 'ncc': 0.5191, 'native_brain_ml': 1234.9, 'seconds': 35.1}
+[354/578] IXI402-Guys-0961 ok {'dice': 0.9665, 'ncc': 0.4869, 'native_brain_ml': 1196.1, 'seconds': 34.9}
+[355/578] IXI403-Guys-0965 ok {'dice': 0.971, 'ncc': 0.482, 'native_brain_ml': 1397.8, 'seconds': 35.4}
+[356/578] IXI404-Guys-0950 ok {'dice': 0.9632, 'ncc': 0.3635, 'native_brain_ml': 1527.1, 'seconds': 36.0}
+[357/578] IXI405-Guys-0948 ok {'dice': 0.9637, 'ncc': 0.4591, 'native_brain_ml': 1364.3, 'seconds': 34.3}
+[358/578] IXI406-Guys-0963 ok {'dice': 0.9643, 'ncc': 0.4775, 'native_brain_ml': 1349.8, 'seconds': 35.5}
+[359/578] IXI407-Guys-0964 ok {'dice': 0.9666, 'ncc': 0.5199, 'native_brain_ml': 1338.3, 'seconds': 34.3}
+[360/578] IXI408-Guys-0962 ok {'dice': 0.9716, 'ncc': 0.4817, 'native_brain_ml': 1401.3, 'seconds': 32.7}
+[361/578] IXI409-Guys-0960 ok {'dice': 0.9684, 'ncc': 0.3921, 'native_brain_ml': 1439.3, 'seconds': 36.8}
+[362/578] IXI410-Guys-0958 ok {'dice': 0.9658, 'ncc': 0.4326, 'native_brain_ml': 1323.4, 'seconds': 34.8}
+[363/578] IXI411-Guys-0959 ok {'dice': 0.9653, 'ncc': 0.4438, 'native_brain_ml': 1355.7, 'seconds': 36.1}
+[364/578] IXI412-Guys-0949 ok {'dice': 0.9646, 'ncc': 0.5102, 'native_brain_ml': 1354.2, 'seconds': 35.0}
+[365/578] IXI413-Guys-0955 ok {'dice': 0.9701, 'ncc': 0.4867, 'native_brain_ml': 1277.1, 'seconds': 32.9}
+[366/578] IXI414-Guys-0957 ok {'dice': 0.9642, 'ncc': 0.4739, 'native_brain_ml': 1198.7, 'seconds': 32.9}
+[367/578] IXI415-Guys-0942 ok {'dice': 0.9609, 'ncc': 0.4125, 'native_brain_ml': 1405.0, 'seconds': 34.7}
+[368/578] IXI416-Guys-1051 ok {'dice': 0.9707, 'ncc': 0.4841, 'native_brain_ml': 1385.7, 'seconds': 32.4}
+[369/578] IXI417-Guys-0939 ok {'dice': 0.9711, 'ncc': 0.4872, 'native_brain_ml': 1511.4, 'seconds': 36.1}
+[370/578] IXI418-Guys-0956 ok {'dice': 0.9697, 'ncc': 0.5052, 'native_brain_ml': 1444.3, 'seconds': 34.9}
+[371/578] IXI419-Guys-1027 ok {'dice': 0.9661, 'ncc': 0.4202, 'native_brain_ml': 1195.7, 'seconds': 33.8}
+[372/578] IXI420-Guys-1028 ok {'dice': 0.9643, 'ncc': 0.4102, 'native_brain_ml': 1190.5, 'seconds': 33.0}
+[373/578] IXI422-Guys-1071 ok {'dice': 0.9662, 'ncc': 0.471, 'native_brain_ml': 1680.1, 'seconds': 35.6}
+[374/578] IXI425-IOP-0988 ERROR
+Traceback (most recent call last):
+  File "D:\IXI\code\preprocess.py", line 87, in process_one
+    n4 = ants.n4_bias_field_correction(den, mask=mask, shrink_factor=4,
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\IXI\env\Lib\site-packages\ants\ops\bias_correction.py", line 276, in n4_bias_field_correction
+    libfn(processed_args)
+RuntimeError: D:\a\ANTsPy\ANTsPy\itksource\Modules\Core\Common\include\itkImageSink.hxx:241:
+ITK ERROR: LabelStatisticsImageFilter(0000012208726C10): Inputs do not occupy the same physical space! 
+InputImage Direction: -9.9972602e-01 2.2945721e-03 -2.3294409e-02
+5.6059616e-06 -9.9516009e-01 -9.8266960e-02
+-2.3407146e-02 -9.8240169e-02 9.9488742e-01
+, InputImagePrimary Direction: -9.9972600e-01 2.2889402e-03 -2.3294410e-02
+0.0000000e+00 -9.9516009e-01 -9.8266973e-02
+-2.3407699e-02 -9.8240304e-02 9.9488742e-01
+
+	Tolerance: 1.0000000e-06
+
+
+[375/578] IXI423-IOP-0974 ok {'dice': 0.9575, 'ncc': 0.365, 'native_brain_ml': 1549.8, 'seconds': 40.5}
+[376/578] IXI424-IOP-0991 ok {'dice': 0.9662, 'ncc': 0.4279, 'native_brain_ml': 1508.1, 'seconds': 38.3}
+[377/578] IXI426-IOP-1011 ok {'dice': 0.9641, 'ncc': 0.3863, 'native_brain_ml': 1592.2, 'seconds': 40.5}
+[378/578] IXI427-IOP-1012 ok {'dice': 0.962, 'ncc': 0.3951, 'native_brain_ml': 1809.0, 'seconds': 41.0}
+[379/578] IXI428-Guys-0996 ok {'dice': 0.9657, 'ncc': 0.4565, 'native_brain_ml': 1272.0, 'seconds': 35.6}
+[380/578] IXI429-Guys-0997 ok {'dice': 0.9612, 'ncc': 0.4378, 'native_brain_ml': 1207.1, 'seconds': 33.8}
+[381/578] IXI430-IOP-0990 ok {'dice': 0.9682, 'ncc': 0.3546, 'native_brain_ml': 1413.1, 'seconds': 36.7}
+[382/578] IXI431-Guys-0986 ok {'dice': 0.9665, 'ncc': 0.439, 'native_brain_ml': 1167.7, 'seconds': 34.3}
+[383/578] IXI432-Guys-0987 ok {'dice': 0.9616, 'ncc': 0.4286, 'native_brain_ml': 1715.2, 'seconds': 38.3}
+[384/578] IXI433-IOP-0989 ok {'dice': 0.9638, 'ncc': 0.4128, 'native_brain_ml': 1428.6, 'seconds': 36.1}
+[385/578] IXI434-IOP-1010 ok {'dice': 0.9658, 'ncc': 0.4427, 'native_brain_ml': 1377.7, 'seconds': 37.3}
+[386/578] IXI435-IOP-1040 ok {'dice': 0.9644, 'ncc': 0.4068, 'native_brain_ml': 1404.1, 'seconds': 36.4}
+[387/578] IXI437-HH-2152 ok {'dice': 0.9668, 'ncc': 0.4492, 'native_brain_ml': 1402.8, 'seconds': 35.5}
+[388/578] IXI436-HH-2153 ok {'dice': 0.9666, 'ncc': 0.5178, 'native_brain_ml': 1574.4, 'seconds': 38.6}
+[389/578] IXI438-HH-2155 ok {'dice': 0.9644, 'ncc': 0.4642, 'native_brain_ml': 1344.1, 'seconds': 34.4}
+[390/578] IXI440-HH-2127 ok {'dice': 0.9675, 'ncc': 0.5401, 'native_brain_ml': 1432.7, 'seconds': 35.4}
+[391/578] IXI442-IOP-1041 ERROR
+Traceback (most recent call last):
+  File "D:\IXI\code\preprocess.py", line 87, in process_one
+    n4 = ants.n4_bias_field_correction(den, mask=mask, shrink_factor=4,
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\IXI\env\Lib\site-packages\ants\ops\bias_correction.py", line 276, in n4_bias_field_correction
+    libfn(processed_args)
+RuntimeError: D:\a\ANTsPy\ANTsPy\itksource\Modules\Core\Common\include\itkImageSink.hxx:241:
+ITK ERROR: LabelStatisticsImageFilter(0000021F43437A10): Inputs do not occupy the same physical space! 
+InputImage Direction: -9.9973590e-01 -2.1309442e-03 -2.2882183e-02
+5.3346847e-06 -9.9571320e-01 9.2494481e-02
+-2.2981193e-02 9.2469938e-02 9.9545024e-01
+, InputImagePrimary Direction: -9.9973591e-01 -2.1363004e-03 -2.2882185e-02
+0.0000000e+00 -9.9571320e-01 9.2494494e-02
+-2.2980697e-02 9.2469816e-02 9.9545024e-01
+
+	Tolerance: 1.0000000e-06
+
+
+[392/578] IXI439-HH-2114 ok {'dice': 0.9683, 'ncc': 0.537, 'native_brain_ml': 1435.3, 'seconds': 37.8}
+[393/578] IXI441-HH-2154 ok {'dice': 0.9677, 'ncc': 0.5016, 'native_brain_ml': 1441.7, 'seconds': 36.2}
+[394/578] IXI443-HH-2215 ok {'dice': 0.9682, 'ncc': 0.4703, 'native_brain_ml': 1345.1, 'seconds': 34.0}
+[395/578] IXI444-HH-2270 ok {'dice': 0.97, 'ncc': 0.4784, 'native_brain_ml': 1272.0, 'seconds': 36.0}
+[396/578] IXI445-HH-2269 ok {'dice': 0.9645, 'ncc': 0.4788, 'native_brain_ml': 1585.3, 'seconds': 37.5}
+[397/578] IXI446-HH-2325 ok {'dice': 0.9704, 'ncc': 0.486, 'native_brain_ml': 1313.4, 'seconds': 35.1}
+[398/578] IXI447-Guys-0979 ok {'dice': 0.9634, 'ncc': 0.3853, 'native_brain_ml': 1295.3, 'seconds': 32.3}
+[399/578] IXI448-HH-2393 ok {'dice': 0.9666, 'ncc': 0.4127, 'native_brain_ml': 1392.4, 'seconds': 33.4}
+[400/578] IXI450-Guys-1093 ok {'dice': 0.9618, 'ncc': 0.3869, 'native_brain_ml': 1354.4, 'seconds': 32.1}
+[401/578] IXI449-Guys-1082 ok {'dice': 0.9676, 'ncc': 0.4958, 'native_brain_ml': 1455.9, 'seconds': 37.3}
+[402/578] IXI451-HH-2212 ok {'dice': 0.9634, 'ncc': 0.4932, 'native_brain_ml': 1399.6, 'seconds': 35.7}
+[403/578] IXI452-HH-2213 ok {'dice': 0.9694, 'ncc': 0.4694, 'native_brain_ml': 1198.6, 'seconds': 32.7}
+[404/578] IXI453-HH-2214 ok {'dice': 0.9689, 'ncc': 0.5072, 'native_brain_ml': 1630.2, 'seconds': 37.0}
+[405/578] IXI454-Guys-1083 ok {'dice': 0.9686, 'ncc': 0.5196, 'native_brain_ml': 1447.5, 'seconds': 36.8}
+[406/578] IXI455-Guys-0981 ok {'dice': 0.9696, 'ncc': 0.4437, 'native_brain_ml': 1414.9, 'seconds': 35.1}
+[407/578] IXI456-Guys-1019 ok {'dice': 0.9689, 'ncc': 0.4556, 'native_brain_ml': 1178.1, 'seconds': 31.0}
+[408/578] IXI457-Guys-0984 ok {'dice': 0.9628, 'ncc': 0.4191, 'native_brain_ml': 2016.3, 'seconds': 40.4}
+[409/578] IXI459-Guys-0992 ok {'dice': 0.9625, 'ncc': 0.4797, 'native_brain_ml': 1118.8, 'seconds': 30.2}
+[410/578] IXI458-Guys-0993 ok {'dice': 0.9675, 'ncc': 0.4626, 'native_brain_ml': 1530.3, 'seconds': 36.4}
+[411/578] IXI462-IOP-1042 ERROR
+Traceback (most recent call last):
+  File "D:\IXI\code\preprocess.py", line 87, in process_one
+    n4 = ants.n4_bias_field_correction(den, mask=mask, shrink_factor=4,
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\IXI\env\Lib\site-packages\ants\ops\bias_correction.py", line 276, in n4_bias_field_correction
+    libfn(processed_args)
+RuntimeError: D:\a\ANTsPy\ANTsPy\itksource\Modules\Core\Common\include\itkImageSink.hxx:241:
+ITK ERROR: LabelStatisticsImageFilter(000001C278CC58D0): Inputs do not occupy the same physical space! 
+InputImage Direction: -9.9468671e-01 -3.3749243e-02 -9.7259160e-02
+4.0807061e-02 -9.9660435e-01 -7.1516155e-02
+-9.4515284e-02 -7.5105041e-02 9.9268630e-01
+, InputImagePrimary Direction: -9.9468684e-01 -3.3753205e-02 -9.7259160e-02
+4.0803094e-02 -9.9660418e-01 -7.1516162e-02
+-9.4515584e-02 -7.5105415e-02 9.9268630e-01
+
+	Tolerance: 1.0000000e-06
+
+
+[412/578] IXI463-IOP-1043 ERROR
+Traceback (most recent call last):
+  File "D:\IXI\code\preprocess.py", line 87, in process_one
+    n4 = ants.n4_bias_field_correction(den, mask=mask, shrink_factor=4,
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\IXI\env\Lib\site-packages\ants\ops\bias_correction.py", line 276, in n4_bias_field_correction
+    libfn(processed_args)
+RuntimeError: D:\a\ANTsPy\ANTsPy\itksource\Modules\Core\Common\include\itkImageSink.hxx:241:
+ITK ERROR: LabelStatisticsImageFilter(000001C278CC33D0): Inputs do not occupy the same physical space! 
+InputImage Direction: -9.9331682e-01 -5.4191421e-02 -1.0190678e-01
+4.8686662e-02 -9.9725691e-01 5.5751830e-02
+-1.0464853e-01 5.0417734e-02 9.9323046e-01
+, InputImagePrimary Direction: -9.9331734e-01 -5.4201025e-02 -1.0190679e-01
+4.8677015e-02 -9.9725644e-01 5.5751830e-02
+-1.0464804e-01 5.0416720e-02 9.9323046e-01
+
+	Tolerance: 1.0000000e-06
+
+
+[413/578] IXI460-Guys-0999 ok {'dice': 0.9604, 'ncc': 0.4139, 'native_brain_ml': 1270.3, 'seconds': 34.5}
+[414/578] IXI461-Guys-0998 ok {'dice': 0.9665, 'ncc': 0.4711, 'native_brain_ml': 1391.2, 'seconds': 37.3}
+[415/578] IXI464-IOP-1029 ok {'dice': 0.9512, 'ncc': 0.3446, 'native_brain_ml': 1437.7, 'seconds': 37.9}
+[416/578] IXI465-HH-2176 ok {'dice': 0.9687, 'ncc': 0.437, 'native_brain_ml': 1483.5, 'seconds': 37.9}
+[417/578] IXI467-Guys-0983 ok {'dice': 0.9694, 'ncc': 0.4734, 'native_brain_ml': 1309.1, 'seconds': 34.8}
+[418/578] IXI470-IOP-1030 ERROR
+Traceback (most recent call last):
+  File "D:\IXI\code\preprocess.py", line 87, in process_one
+    n4 = ants.n4_bias_field_correction(den, mask=mask, shrink_factor=4,
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\IXI\env\Lib\site-packages\ants\ops\bias_correction.py", line 276, in n4_bias_field_correction
+    libfn(processed_args)
+RuntimeError: D:\a\ANTsPy\ANTsPy\itksource\Modules\Core\Common\include\itkImageSink.hxx:241:
+ITK ERROR: LabelStatisticsImageFilter(0000021F43438A40): Inputs do not occupy the same physical space! 
+InputImage Direction: -9.9808425e-01 6.1089598e-02 9.7926123e-03
+-6.1869492e-02 -9.8549961e-01 -1.5799584e-01
+-1.2866255e-06 -1.5829903e-01 9.8739122e-01
+, InputImagePrimary Direction: -9.9808474e-01 6.1097708e-02 9.7926123e-03
+-6.1861484e-02 -9.8549911e-01 -1.5799583e-01
+0.0000000e+00 -1.5829903e-01 9.8739122e-01
+
+	Tolerance: 1.0000000e-06
+
+
+[419/578] IXI473-IOP-1137 ERROR
+Traceback (most recent call last):
+  File "D:\IXI\code\preprocess.py", line 87, in process_one
+    n4 = ants.n4_bias_field_correction(den, mask=mask, shrink_factor=4,
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\IXI\env\Lib\site-packages\ants\ops\bias_correction.py", line 276, in n4_bias_field_correction
+    libfn(processed_args)
+RuntimeError: D:\a\ANTsPy\ANTsPy\itksource\Modules\Core\Common\include\itkImageSink.hxx:241:
+ITK ERROR: LabelStatisticsImageFilter(0000021F43437EB0): Inputs do not occupy the same physical space! 
+InputImage Direction: -9.9941880e-01 2.2298186e-03 -3.4015956e-02
+1.9565714e-06 -9.9785460e-01 -6.5468989e-02
+-3.4088962e-02 -6.5431006e-02 9.9727465e-01
+, InputImagePrimary Direction: -9.9941880e-01 2.2278591e-03 -3.4015959e-02
+0.0000000e+00 -9.9785460e-01 -6.5468989e-02
+-3.4089091e-02 -6.5431073e-02 9.9727465e-01
+
+	Tolerance: 1.0000000e-06
+
+
+[420/578] IXI474-IOP-1138 ERROR
+Traceback (most recent call last):
+  File "D:\IXI\code\preprocess.py", line 87, in process_one
+    n4 = ants.n4_bias_field_correction(den, mask=mask, shrink_factor=4,
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\IXI\env\Lib\site-packages\ants\ops\bias_correction.py", line 276, in n4_bias_field_correction
+    libfn(processed_args)
+RuntimeError: D:\a\ANTsPy\ANTsPy\itksource\Modules\Core\Common\include\itkImageSink.hxx:241:
+ITK ERROR: LabelStatisticsImageFilter(0000021F434385A0): Inputs do not occupy the same physical space! 
+InputImage Direction: -9.9938290e-01 -5.8646807e-03 3.4632706e-02
+-4.9651571e-06 -9.8593966e-01 -1.6710171e-01
+3.5125753e-02 -1.6699876e-01 9.8533121e-01
+, InputImagePrimary Direction: -9.9938287e-01 -5.8596478e-03 3.4632702e-02
+0.0000000e+00 -9.8593966e-01 -1.6710171e-01
+3.5126597e-02 -1.6699894e-01 9.8533121e-01
+
+	Tolerance: 1.0000000e-06
+
+
+[421/578] IXI468-Guys-0985 ok {'dice': 0.9677, 'ncc': 0.4301, 'native_brain_ml': 1464.2, 'seconds': 36.0}
+[422/578] IXI476-IOP-1140 ERROR
+Traceback (most recent call last):
+  File "D:\IXI\code\preprocess.py", line 87, in process_one
+    n4 = ants.n4_bias_field_correction(den, mask=mask, shrink_factor=4,
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\IXI\env\Lib\site-packages\ants\ops\bias_correction.py", line 276, in n4_bias_field_correction
+    libfn(processed_args)
+RuntimeError: D:\a\ANTsPy\ANTsPy\itksource\Modules\Core\Common\include\itkImageSink.hxx:241:
+ITK ERROR: LabelStatisticsImageFilter(000001C278CC4400): Inputs do not occupy the same physical space! 
+InputImage Direction: -9.9992734e-01 -9.1140890e-04 1.2020512e-02
+4.1082861e-06 -9.9716362e-01 -7.5264333e-02
+1.2055015e-02 -7.5258815e-02 9.9709116e-01
+, InputImagePrimary Direction: -9.9992734e-01 -9.1552864e-04 1.2020512e-02
+0.0000000e+00 -9.9716362e-01 -7.5264339e-02
+1.2054704e-02 -7.5258772e-02 9.9709116e-01
+
+	Tolerance: 1.0000000e-06
+
+
+[423/578] IXI469-IOP-1136 ok {'dice': 0.9693, 'ncc': 0.4326, 'native_brain_ml': 1566.5, 'seconds': 38.2}
+[424/578] IXI478-IOP-1142 ERROR
+Traceback (most recent call last):
+  File "D:\IXI\code\preprocess.py", line 87, in process_one
+    n4 = ants.n4_bias_field_correction(den, mask=mask, shrink_factor=4,
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\IXI\env\Lib\site-packages\ants\ops\bias_correction.py", line 276, in n4_bias_field_correction
+    libfn(processed_args)
+RuntimeError: D:\a\ANTsPy\ANTsPy\itksource\Modules\Core\Common\include\itkImageSink.hxx:241:
+ITK ERROR: LabelStatisticsImageFilter(00000122087277A0): Inputs do not occupy the same physical space! 
+InputImage Direction: -9.9829787e-01 3.1124166e-04 -5.8320424e-02
+6.0808410e-06 -9.9998520e-01 -5.4407621e-03
+-5.8321262e-02 -5.4318556e-03 9.9828309e-01
+, InputImagePrimary Direction: -9.9829786e-01 3.0517107e-04 -5.8320424e-02
+0.0000000e+00 -9.9998520e-01 -5.4407625e-03
+-5.8321294e-02 -5.4322111e-03 9.9828309e-01
+
+	Tolerance: 1.0000000e-06
+
+
+[425/578] IXI475-IOP-1139 ok {'dice': 0.9594, 'ncc': 0.4292, 'native_brain_ml': 1455.7, 'seconds': 38.2}
+[426/578] IXI477-IOP-1141 ok {'dice': 0.9606, 'ncc': 0.431, 'native_brain_ml': 1273.9, 'seconds': 37.4}
+[427/578] IXI479-Guys-1034 ok {'dice': 0.9626, 'ncc': 0.4534, 'native_brain_ml': 1282.7, 'seconds': 33.9}
+[428/578] IXI480-Guys-1033 ok {'dice': 0.963, 'ncc': 0.4344, 'native_brain_ml': 1277.3, 'seconds': 36.4}
+[429/578] IXI481-HH-2175 ok {'dice': 0.9653, 'ncc': 0.4352, 'native_brain_ml': 1361.5, 'seconds': 35.8}
+[430/578] IXI482-HH-2178 ok {'dice': 0.9654, 'ncc': 0.4347, 'native_brain_ml': 1335.8, 'seconds': 34.5}
+[431/578] IXI484-HH-2179 ok {'dice': 0.9661, 'ncc': 0.4879, 'native_brain_ml': 1399.7, 'seconds': 35.6}
+[432/578] IXI483-HH-2177 ok {'dice': 0.9631, 'ncc': 0.4743, 'native_brain_ml': 1716.2, 'seconds': 38.9}
+[433/578] IXI485-HH-2180 ok {'dice': 0.9661, 'ncc': 0.4532, 'native_brain_ml': 1183.2, 'seconds': 34.7}
+[434/578] IXI486-Guys-1005 ok {'dice': 0.9599, 'ncc': 0.4125, 'native_brain_ml': 1041.2, 'seconds': 31.0}
+[435/578] IXI487-Guys-1037 ok {'dice': 0.9687, 'ncc': 0.4487, 'native_brain_ml': 1576.0, 'seconds': 37.3}
+[436/578] IXI488-Guys-1015 ok {'dice': 0.9597, 'ncc': 0.3651, 'native_brain_ml': 1461.7, 'seconds': 36.0}
+[437/578] IXI489-Guys-1014 ok {'dice': 0.9621, 'ncc': 0.2454, 'native_brain_ml': 1406.7, 'seconds': 33.7}
+[438/578] IXI490-Guys-1018 ok {'dice': 0.9675, 'ncc': 0.492, 'native_brain_ml': 1266.7, 'seconds': 34.1}
+[439/578] IXI491-Guys-1032 ok {'dice': 0.9601, 'ncc': 0.4169, 'native_brain_ml': 1300.4, 'seconds': 34.4}
+[440/578] IXI492-Guys-1022 ok {'dice': 0.9684, 'ncc': 0.5024, 'native_brain_ml': 1367.2, 'seconds': 33.2}
+[441/578] IXI493-Guys-1007 ok {'dice': 0.9696, 'ncc': 0.488, 'native_brain_ml': 1445.5, 'seconds': 36.7}
+[442/578] IXI494-Guys-1008 ok {'dice': 0.9691, 'ncc': 0.4297, 'native_brain_ml': 1659.6, 'seconds': 36.1}
+[443/578] IXI495-Guys-1009 ok {'dice': 0.9689, 'ncc': 0.4996, 'native_brain_ml': 1412.0, 'seconds': 33.0}
+[444/578] IXI496-Guys-1045 ok {'dice': 0.9614, 'ncc': 0.4599, 'native_brain_ml': 1169.5, 'seconds': 31.4}
+[445/578] IXI497-Guys-1002 ok {'dice': 0.9655, 'ncc': 0.3749, 'native_brain_ml': 1692.2, 'seconds': 35.1}
+[446/578] IXI498-Guys-1050 ok {'dice': 0.9637, 'ncc': 0.4814, 'native_brain_ml': 1204.6, 'seconds': 33.5}
+[447/578] IXI499-Guys-1004 ok {'dice': 0.9709, 'ncc': 0.3971, 'native_brain_ml': 1456.5, 'seconds': 33.9}
+[448/578] IXI501-Guys-1016 ok {'dice': 0.9692, 'ncc': 0.4633, 'native_brain_ml': 1462.0, 'seconds': 34.7}
+[449/578] IXI502-Guys-1020 ok {'dice': 0.9677, 'ncc': 0.4611, 'native_brain_ml': 1231.6, 'seconds': 33.3}
+[450/578] IXI503-Guys-1021 ok {'dice': 0.9633, 'ncc': 0.4178, 'native_brain_ml': 1511.3, 'seconds': 35.7}
+[451/578] IXI504-Guys-1025 ok {'dice': 0.9701, 'ncc': 0.4544, 'native_brain_ml': 1493.0, 'seconds': 32.6}
+[452/578] IXI505-Guys-1026 ok {'dice': 0.9663, 'ncc': 0.4475, 'native_brain_ml': 1122.0, 'seconds': 32.6}
+[453/578] IXI506-Guys-1035 ok {'dice': 0.9679, 'ncc': 0.4328, 'native_brain_ml': 1461.8, 'seconds': 34.7}
+[454/578] IXI510-IOP-1143 ERROR
+Traceback (most recent call last):
+  File "D:\IXI\code\preprocess.py", line 87, in process_one
+    n4 = ants.n4_bias_field_correction(den, mask=mask, shrink_factor=4,
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\IXI\env\Lib\site-packages\ants\ops\bias_correction.py", line 276, in n4_bias_field_correction
+    libfn(processed_args)
+RuntimeError: D:\a\ANTsPy\ANTsPy\itksource\Modules\Core\Common\include\itkImageSink.hxx:241:
+ITK ERROR: LabelStatisticsImageFilter(0000021F434377C0): Inputs do not occupy the same physical space! 
+InputImage Direction: -9.9941568e-01 3.2363187e-03 -3.4026899e-02
+1.3544825e-06 -9.9550369e-01 -9.4722733e-02
+-3.4180461e-02 -9.4667428e-02 9.9492199e-01
+, InputImagePrimary Direction: -9.9941567e-01 3.2349590e-03 -3.4026902e-02
+0.0000000e+00 -9.9550369e-01 -9.4722726e-02
+-3.4180588e-02 -9.4667470e-02 9.9492199e-01
+
+	Tolerance: 1.0000000e-06
+
+
+[455/578] IXI508-HH-2268 ok {'dice': 0.9598, 'ncc': 0.5049, 'native_brain_ml': 1207.1, 'seconds': 32.2}
+[456/578] IXI507-Guys-1036 ok {'dice': 0.9621, 'ncc': 0.4212, 'native_brain_ml': 1549.9, 'seconds': 35.1}
+[457/578] IXI511-HH-2238 ok {'dice': 0.9631, 'ncc': 0.5045, 'native_brain_ml': 1297.8, 'seconds': 32.5}
+[458/578] IXI512-Guys-1054 ok {'dice': 0.9689, 'ncc': 0.4252, 'native_brain_ml': 1367.5, 'seconds': 33.1}
+[459/578] IXI515-HH-2377 ok {'dice': 0.9677, 'ncc': 0.4908, 'native_brain_ml': 1286.4, 'seconds': 35.6}
+[460/578] IXI516-HH-2297 ok {'dice': 0.9639, 'ncc': 0.4645, 'native_brain_ml': 1290.5, 'seconds': 33.5}
+[461/578] IXI518-HH-2239 ok {'dice': 0.9536, 'ncc': 0.431, 'native_brain_ml': 1341.5, 'seconds': 35.9}
+[462/578] IXI517-IOP-1144 ok {'dice': 0.9652, 'ncc': 0.4697, 'native_brain_ml': 1517.3, 'seconds': 41.1}
+[463/578] IXI519-HH-2240 ok {'dice': 0.9626, 'ncc': 0.5133, 'native_brain_ml': 1577.9, 'seconds': 36.5}
+[464/578] IXI521-HH-2353 ok {'dice': 0.9644, 'ncc': 0.4683, 'native_brain_ml': 1366.0, 'seconds': 31.8}
+[465/578] IXI522-HH-2453 ok {'dice': 0.9642, 'ncc': 0.5236, 'native_brain_ml': 1486.0, 'seconds': 33.4}
+[466/578] IXI523-Guys-1056 ok {'dice': 0.958, 'ncc': 0.4348, 'native_brain_ml': 1358.9, 'seconds': 34.3}
+[467/578] IXI524-HH-2412 ok {'dice': 0.9643, 'ncc': 0.5023, 'native_brain_ml': 1423.9, 'seconds': 38.5}
+[468/578] IXI525-HH-2413 ok {'dice': 0.9639, 'ncc': 0.5013, 'native_brain_ml': 1467.2, 'seconds': 37.8}
+[469/578] IXI526-HH-2392 ok {'dice': 0.9619, 'ncc': 0.4785, 'native_brain_ml': 1063.9, 'seconds': 32.5}
+[470/578] IXI527-HH-2376 ok {'dice': 0.9664, 'ncc': 0.4975, 'native_brain_ml': 1853.4, 'seconds': 40.8}
+[471/578] IXI528-Guys-1073 ok {'dice': 0.9646, 'ncc': 0.4717, 'native_brain_ml': 1737.5, 'seconds': 38.9}
+[472/578] IXI531-Guys-1057 ok {'dice': 0.9682, 'ncc': 0.4378, 'native_brain_ml': 1530.6, 'seconds': 35.2}
+[473/578] IXI533-Guys-1066 ok {'dice': 0.9636, 'ncc': 0.4593, 'native_brain_ml': 1217.5, 'seconds': 35.8}
+[474/578] IXI534-Guys-1062 ok {'dice': 0.963, 'ncc': 0.4609, 'native_brain_ml': 1287.1, 'seconds': 33.6}
+[475/578] IXI532-IOP-1145 ok {'dice': 0.9635, 'ncc': 0.4133, 'native_brain_ml': 1519.3, 'seconds': 38.3}
+[476/578] IXI535-Guys-1061 ok {'dice': 0.9676, 'ncc': 0.4457, 'native_brain_ml': 1414.4, 'seconds': 35.2}
+[477/578] IXI536-Guys-1059 ok {'dice': 0.9623, 'ncc': 0.446, 'native_brain_ml': 1236.8, 'seconds': 34.9}
+[478/578] IXI537-HH-2378 ok {'dice': 0.9682, 'ncc': 0.4776, 'native_brain_ml': 1469.9, 'seconds': 37.0}
+[479/578] IXI541-IOP-1146 ERROR
+Traceback (most recent call last):
+  File "D:\IXI\code\preprocess.py", line 87, in process_one
+    n4 = ants.n4_bias_field_correction(den, mask=mask, shrink_factor=4,
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\IXI\env\Lib\site-packages\ants\ops\bias_correction.py", line 276, in n4_bias_field_correction
+    libfn(processed_args)
+RuntimeError: D:\a\ANTsPy\ANTsPy\itksource\Modules\Core\Common\include\itkImageSink.hxx:241:
+ITK ERROR: LabelStatisticsImageFilter(00000122087262D0): Inputs do not occupy the same physical space! 
+InputImage Direction: -9.9871592e-01 -3.9044810e-03 -5.0510050e-02
+1.8172758e-06 -9.9702836e-01 7.7035426e-02
+-5.0660741e-02 7.6936418e-02 9.9574810e-01
+, InputImagePrimary Direction: -9.9871593e-01 -3.9063014e-03 -5.0510050e-02
+0.0000000e+00 -9.9702836e-01 7.7035426e-02
+-5.0660595e-02 7.6936330e-02 9.9574810e-01
+
+	Tolerance: 1.0000000e-06
+
+
+[480/578] IXI542-IOP-1147 ERROR
+Traceback (most recent call last):
+  File "D:\IXI\code\preprocess.py", line 87, in process_one
+    n4 = ants.n4_bias_field_correction(den, mask=mask, shrink_factor=4,
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\IXI\env\Lib\site-packages\ants\ops\bias_correction.py", line 276, in n4_bias_field_correction
+    libfn(processed_args)
+RuntimeError: D:\a\ANTsPy\ANTsPy\itksource\Modules\Core\Common\include\itkImageSink.hxx:241:
+ITK ERROR: LabelStatisticsImageFilter(00000122087280E0): Inputs do not occupy the same physical space! 
+InputImage Direction: -9.9995781e-01 1.1933904e-03 9.1077054e-03
+3.1236348e-06 -9.9148020e-01 1.3025745e-01
+9.1855587e-03 1.3025199e-01 9.9143837e-01
+, InputImagePrimary Direction: -9.9995781e-01 1.1902402e-03 9.1077061e-03
+0.0000000e+00 -9.9148020e-01 1.3025746e-01
+9.1859679e-03 1.3025203e-01 9.9143837e-01
+
+	Tolerance: 1.0000000e-06
+
+
+[481/578] IXI539-Guys-1067 ok {'dice': 0.9616, 'ncc': 0.4275, 'native_brain_ml': 1221.4, 'seconds': 34.1}
+[482/578] IXI538-HH-2411 ok {'dice': 0.9652, 'ncc': 0.3732, 'native_brain_ml': 1428.8, 'seconds': 37.4}
+[483/578] IXI543-IOP-1148 ok {'dice': 0.9676, 'ncc': 0.4288, 'native_brain_ml': 1460.0, 'seconds': 36.6}
+[484/578] IXI547-IOP-1149 ERROR
+Traceback (most recent call last):
+  File "D:\IXI\code\preprocess.py", line 87, in process_one
+    n4 = ants.n4_bias_field_correction(den, mask=mask, shrink_factor=4,
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\IXI\env\Lib\site-packages\ants\ops\bias_correction.py", line 276, in n4_bias_field_correction
+    libfn(processed_args)
+RuntimeError: D:\a\ANTsPy\ANTsPy\itksource\Modules\Core\Common\include\itkImageSink.hxx:241:
+ITK ERROR: LabelStatisticsImageFilter(00000122087280E0): Inputs do not occupy the same physical space! 
+InputImage Direction: -9.9941775e-01 -5.3695198e-03 3.3694709e-02
+1.7112070e-06 -9.8754724e-01 -1.5732276e-01
+3.4119862e-02 -1.5723109e-01 9.8697225e-01
+, InputImagePrimary Direction: -9.9941776e-01 -5.3712516e-03 3.3694709e-02
+0.0000000e+00 -9.8754724e-01 -1.5732275e-01
+3.4119592e-02 -1.5723104e-01 9.8697225e-01
+
+	Tolerance: 1.0000000e-06
+
+
+[485/578] IXI548-IOP-1150 ERROR
+Traceback (most recent call last):
+  File "D:\IXI\code\preprocess.py", line 87, in process_one
+    n4 = ants.n4_bias_field_correction(den, mask=mask, shrink_factor=4,
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\IXI\env\Lib\site-packages\ants\ops\bias_correction.py", line 276, in n4_bias_field_correction
+    libfn(processed_args)
+RuntimeError: D:\a\ANTsPy\ANTsPy\itksource\Modules\Core\Common\include\itkImageSink.hxx:241:
+ITK ERROR: LabelStatisticsImageFilter(0000012208726C10): Inputs do not occupy the same physical space! 
+InputImage Direction: -9.9924689e-01 6.0408787e-03 -3.8329646e-02
+-1.0089785e-03 -9.9151837e-01 -1.2996267e-01
+-3.8789636e-02 -1.2982612e-01 9.9077775e-01
+, InputImagePrimary Direction: -9.9924690e-01 6.0427220e-03 -3.8329646e-02
+-1.0071499e-03 -9.9151837e-01 -1.2996267e-01
+-3.8789394e-02 -1.2982605e-01 9.9077775e-01
+
+	Tolerance: 1.0000000e-06
+
+
+[486/578] IXI544-HH-2395 ok {'dice': 0.9564, 'ncc': 0.4554, 'native_brain_ml': 1265.8, 'seconds': 34.5}
+[487/578] IXI546-HH-2450 ok {'dice': 0.9629, 'ncc': 0.4973, 'native_brain_ml': 1219.1, 'seconds': 34.1}
+[488/578] IXI549-Guys-1046 ok {'dice': 0.9625, 'ncc': 0.4648, 'native_brain_ml': 1668.8, 'seconds': 38.1}
+[489/578] IXI550-Guys-1069 ok {'dice': 0.9646, 'ncc': 0.4891, 'native_brain_ml': 1323.0, 'seconds': 35.4}
+[490/578] IXI551-Guys-1065 ok {'dice': 0.9727, 'ncc': 0.4555, 'native_brain_ml': 1449.4, 'seconds': 36.0}
+[491/578] IXI552-Guys-1063 ok {'dice': 0.96, 'ncc': 0.3959, 'native_brain_ml': 1359.7, 'seconds': 35.3}
+[492/578] IXI553-IOP-1151 ok {'dice': 0.9687, 'ncc': 0.4558, 'native_brain_ml': 1635.9, 'seconds': 37.7}
+[493/578] IXI554-Guys-1068 ok {'dice': 0.9599, 'ncc': 0.3346, 'native_brain_ml': 1458.5, 'seconds': 35.4}
+[494/578] IXI555-Guys-1074 ok {'dice': 0.9626, 'ncc': 0.4663, 'native_brain_ml': 1185.2, 'seconds': 29.8}
+[495/578] IXI559-HH-2394 ok {'dice': 0.9615, 'ncc': 0.4602, 'native_brain_ml': 1184.3, 'seconds': 31.6}
+[496/578] IXI556-HH-2452 ok {'dice': 0.9677, 'ncc': 0.4625, 'native_brain_ml': 1512.2, 'seconds': 35.8}
+[497/578] IXI558-Guys-1079 ok {'dice': 0.9679, 'ncc': 0.4753, 'native_brain_ml': 1325.3, 'seconds': 35.4}
+[498/578] IXI562-Guys-1131 ok {'dice': 0.9718, 'ncc': 0.5075, 'native_brain_ml': 1364.2, 'seconds': 36.7}
+[499/578] IXI561-IOP-1152 ok {'dice': 0.9581, 'ncc': 0.48, 'native_brain_ml': 1274.9, 'seconds': 38.4}
+[500/578] IXI560-Guys-1070 ok {'dice': 0.97, 'ncc': 0.4825, 'native_brain_ml': 1605.0, 'seconds': 39.3}
+[501/578] IXI566-HH-2535 ok {'dice': 0.9654, 'ncc': 0.4633, 'native_brain_ml': 1274.9, 'seconds': 34.2}
+[502/578] IXI563-IOP-1153 ok {'dice': 0.9546, 'ncc': 0.4788, 'native_brain_ml': 1346.5, 'seconds': 36.9}
+[503/578] IXI565-HH-2534 ok {'dice': 0.9673, 'ncc': 0.4876, 'native_brain_ml': 1469.0, 'seconds': 36.4}
+[504/578] IXI568-HH-2607 ok {'dice': 0.9618, 'ncc': 0.4747, 'native_brain_ml': 1248.7, 'seconds': 33.1}
+[505/578] IXI571-IOP-1154 ERROR
+Traceback (most recent call last):
+  File "D:\IXI\code\preprocess.py", line 87, in process_one
+    n4 = ants.n4_bias_field_correction(den, mask=mask, shrink_factor=4,
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\IXI\env\Lib\site-packages\ants\ops\bias_correction.py", line 276, in n4_bias_field_correction
+    libfn(processed_args)
+RuntimeError: D:\a\ANTsPy\ANTsPy\itksource\Modules\Core\Common\include\itkImageSink.hxx:241:
+ITK ERROR: LabelStatisticsImageFilter(000001C278CC51E0): Inputs do not occupy the same physical space! 
+InputImage Direction: -9.9948447e-01 -4.2704732e-03 3.1820617e-02
+2.1201567e-06 -9.9112319e-01 -1.3294668e-01
+3.2105900e-02 -1.3287809e-01 9.9061225e-01
+, InputImagePrimary Direction: -9.9948448e-01 -4.2726110e-03 3.1820620e-02
+0.0000000e+00 -9.9112319e-01 -1.3294669e-01
+3.2105616e-02 -1.3287802e-01 9.9061225e-01
+
+	Tolerance: 1.0000000e-06
+
+
+[506/578] IXI567-HH-2536 ok {'dice': 0.9699, 'ncc': 0.547, 'native_brain_ml': 1355.5, 'seconds': 34.6}
+[507/578] IXI573-IOP-1155 ERROR
+Traceback (most recent call last):
+  File "D:\IXI\code\preprocess.py", line 87, in process_one
+    n4 = ants.n4_bias_field_correction(den, mask=mask, shrink_factor=4,
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\IXI\env\Lib\site-packages\ants\ops\bias_correction.py", line 276, in n4_bias_field_correction
+    libfn(processed_args)
+RuntimeError: D:\a\ANTsPy\ANTsPy\itksource\Modules\Core\Common\include\itkImageSink.hxx:241:
+ITK ERROR: LabelStatisticsImageFilter(0000012208725050): Inputs do not occupy the same physical space! 
+InputImage Direction: -9.9946263e-01 2.7749451e-03 -3.2661235e-02
+3.0290324e-04 -9.9558578e-01 -9.3855498e-02
+-3.2777504e-02 -9.3814953e-02 9.9504994e-01
+, InputImagePrimary Direction: -9.9946263e-01 2.7772295e-03 -3.2661232e-02
+3.0517889e-04 -9.9558578e-01 -9.3855499e-02
+-3.2777287e-02 -9.3814882e-02 9.9504994e-01
+
+	Tolerance: 1.0000000e-06
+
+
+[508/578] IXI574-IOP-1156 ERROR
+Traceback (most recent call last):
+  File "D:\IXI\code\preprocess.py", line 87, in process_one
+    n4 = ants.n4_bias_field_correction(den, mask=mask, shrink_factor=4,
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\IXI\env\Lib\site-packages\ants\ops\bias_correction.py", line 276, in n4_bias_field_correction
+    libfn(processed_args)
+RuntimeError: D:\a\ANTsPy\ANTsPy\itksource\Modules\Core\Common\include\itkImageSink.hxx:241:
+ITK ERROR: LabelStatisticsImageFilter(0000012208725BE0): Inputs do not occupy the same physical space! 
+InputImage Direction: -9.9933699e-01 -7.3257899e-03 -3.5663990e-02
+-1.3791513e-06 -9.7954044e-01 2.0124740e-01
+-3.6408618e-02 2.0111402e-01 9.7889099e-01
+, InputImagePrimary Direction: -9.9933698e-01 -7.3243832e-03 -3.5663990e-02
+0.0000000e+00 -9.7954044e-01 2.0124742e-01
+-3.6408899e-02 2.0111409e-01 9.7889098e-01
+
+	Tolerance: 1.0000000e-06
+
+
+[509/578] IXI569-Guys-1101 ok {'dice': 0.9677, 'ncc': 0.4657, 'native_brain_ml': 1615.7, 'seconds': 37.6}
+[510/578] IXI572-HH-2605 ok {'dice': 0.9655, 'ncc': 0.5135, 'native_brain_ml': 1318.7, 'seconds': 34.9}
+[511/578] IXI575-HH-2658 ok {'dice': 0.9666, 'ncc': 0.5336, 'native_brain_ml': 1310.6, 'seconds': 35.5}
+[512/578] IXI576-Guys-1077 ok {'dice': 0.9693, 'ncc': 0.488, 'native_brain_ml': 1274.9, 'seconds': 34.1}
+[513/578] IXI577-HH-2661 ok {'dice': 0.969, 'ncc': 0.4736, 'native_brain_ml': 1334.2, 'seconds': 35.6}
+[514/578] IXI578-Guys-1078 ok {'dice': 0.9728, 'ncc': 0.4675, 'native_brain_ml': 1502.5, 'seconds': 35.8}
+[515/578] IXI579-Guys-1126 ok {'dice': 0.9619, 'ncc': 0.482, 'native_brain_ml': 1418.9, 'seconds': 34.8}
+[516/578] IXI580-IOP-1157 ok {'dice': 0.9571, 'ncc': 0.4025, 'native_brain_ml': 1402.3, 'seconds': 38.2}
+[517/578] IXI584-Guys-1129 ok {'dice': 0.9663, 'ncc': 0.4715, 'native_brain_ml': 1758.2, 'seconds': 38.1}
+[518/578] IXI582-Guys-1127 ok {'dice': 0.9691, 'ncc': 0.4902, 'native_brain_ml': 1526.4, 'seconds': 39.4}
+[519/578] IXI585-Guys-1130 ok {'dice': 0.962, 'ncc': 0.4468, 'native_brain_ml': 1477.4, 'seconds': 33.1}
+[520/578] IXI588-IOP-1158 ERROR
+Traceback (most recent call last):
+  File "D:\IXI\code\preprocess.py", line 87, in process_one
+    n4 = ants.n4_bias_field_correction(den, mask=mask, shrink_factor=4,
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\IXI\env\Lib\site-packages\ants\ops\bias_correction.py", line 276, in n4_bias_field_correction
+    libfn(processed_args)
+RuntimeError: D:\a\ANTsPy\ANTsPy\itksource\Modules\Core\Common\include\itkImageSink.hxx:241:
+ITK ERROR: LabelStatisticsImageFilter(000001C278CC3D10): Inputs do not occupy the same physical space! 
+InputImage Direction: -9.9937424e-01 -8.8913519e-04 -3.5360225e-02
+-4.1383918e-06 -9.9968107e-01 2.5254011e-02
+-3.5371397e-02 2.5238354e-02 9.9905550e-01
+, InputImagePrimary Direction: -9.9937423e-01 -8.8499807e-04 -3.5360225e-02
+0.0000000e+00 -9.9968107e-01 2.5254010e-02
+-3.5371508e-02 2.5238501e-02 9.9905550e-01
+
+	Tolerance: 1.0000000e-06
+
+
+[521/578] IXI586-HH-2451 ok {'dice': 0.9623, 'ncc': 0.5023, 'native_brain_ml': 1648.7, 'seconds': 39.2}
+[522/578] IXI587-Guys-1128 ok {'dice': 0.9717, 'ncc': 0.5139, 'native_brain_ml': 1742.7, 'seconds': 40.6}
+[523/578] IXI589-Guys-1080 ok {'dice': 0.9679, 'ncc': 0.5171, 'native_brain_ml': 1567.9, 'seconds': 38.6}
+[524/578] IXI591-Guys-1084 ok {'dice': 0.9591, 'ncc': 0.425, 'native_brain_ml': 1225.1, 'seconds': 33.2}
+[525/578] IXI592-Guys-1085 ok {'dice': 0.9707, 'ncc': 0.4787, 'native_brain_ml': 1624.2, 'seconds': 36.1}
+[526/578] IXI593-Guys-1109 ok {'dice': 0.9707, 'ncc': 0.518, 'native_brain_ml': 1186.4, 'seconds': 34.7}
+[527/578] IXI594-Guys-1089 ok {'dice': 0.9568, 'ncc': 0.4207, 'native_brain_ml': 1395.2, 'seconds': 33.8}
+[528/578] IXI597-IOP-1161 ERROR
+Traceback (most recent call last):
+  File "D:\IXI\code\preprocess.py", line 87, in process_one
+    n4 = ants.n4_bias_field_correction(den, mask=mask, shrink_factor=4,
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\IXI\env\Lib\site-packages\ants\ops\bias_correction.py", line 276, in n4_bias_field_correction
+    libfn(processed_args)
+RuntimeError: D:\a\ANTsPy\ANTsPy\itksource\Modules\Core\Common\include\itkImageSink.hxx:241:
+ITK ERROR: LabelStatisticsImageFilter(0000021F43438A40): Inputs do not occupy the same physical space! 
+InputImage Direction: -9.9937203e-01 -8.8452144e-03 3.4311922e-02
+4.9552488e-06 -9.6837687e-01 -2.4949199e-01
+3.5433683e-02 -2.4933513e-01 9.6776879e-01
+, InputImagePrimary Direction: -9.9937208e-01 -8.8503290e-03 3.4311922e-02
+0.0000000e+00 -9.6837686e-01 -2.4949199e-01
+3.5432401e-02 -2.4933497e-01 9.6776879e-01
+
+	Tolerance: 1.0000000e-06
+
+
+[529/578] IXI595-IOP-1159 ok {'dice': 0.9664, 'ncc': 0.4346, 'native_brain_ml': 1465.5, 'seconds': 36.9}
+[530/578] IXI596-IOP-1160 ok {'dice': 0.9667, 'ncc': 0.4344, 'native_brain_ml': 1453.6, 'seconds': 38.6}
+[531/578] IXI598-HH-2606 ok {'dice': 0.9677, 'ncc': 0.5171, 'native_brain_ml': 1325.2, 'seconds': 36.1}
+[532/578] IXI599-HH-2659 ok {'dice': 0.9652, 'ncc': 0.4341, 'native_brain_ml': 1624.4, 'seconds': 39.8}
+[533/578] IXI601-HH-2700 ok {'dice': 0.9646, 'ncc': 0.4967, 'native_brain_ml': 1374.4, 'seconds': 35.3}
+[534/578] IXI600-HH-2660 ok {'dice': 0.965, 'ncc': 0.4875, 'native_brain_ml': 1527.2, 'seconds': 38.7}
+[535/578] IXI603-HH-2701 ok {'dice': 0.9681, 'ncc': 0.4867, 'native_brain_ml': 1455.9, 'seconds': 36.8}
+[536/578] IXI605-HH-2598 ok {'dice': 0.9656, 'ncc': 0.5088, 'native_brain_ml': 1239.0, 'seconds': 35.1}
+[537/578] IXI606-HH-2601 ok {'dice': 0.9645, 'ncc': 0.4998, 'native_brain_ml': 1394.3, 'seconds': 36.1}
+[538/578] IXI607-Guys-1097 ok {'dice': 0.9671, 'ncc': 0.4016, 'native_brain_ml': 1434.0, 'seconds': 32.7}
+[539/578] IXI608-HH-2599 ok {'dice': 0.9613, 'ncc': 0.4357, 'native_brain_ml': 1542.6, 'seconds': 37.5}
+[540/578] IXI609-HH-2600 ok {'dice': 0.9655, 'ncc': 0.4405, 'native_brain_ml': 1473.4, 'seconds': 36.9}
+[541/578] IXI610-HH-2649 ok {'dice': 0.9608, 'ncc': 0.4806, 'native_brain_ml': 1431.3, 'seconds': 37.8}
+[542/578] IXI611-HH-2650 ok {'dice': 0.9662, 'ncc': 0.3908, 'native_brain_ml': 1612.8, 'seconds': 40.0}
+[543/578] IXI612-HH-2688 ok {'dice': 0.9669, 'ncc': 0.54, 'native_brain_ml': 1386.7, 'seconds': 37.4}
+[544/578] IXI613-HH-2734 ok {'dice': 0.9599, 'ncc': 0.4648, 'native_brain_ml': 1644.8, 'seconds': 34.7}
+[545/578] IXI616-Guys-1092 ok {'dice': 0.9638, 'ncc': 0.4566, 'native_brain_ml': 1394.4, 'seconds': 34.9}
+[546/578] IXI614-HH-2735 ok {'dice': 0.9635, 'ncc': 0.512, 'native_brain_ml': 1631.1, 'seconds': 37.6}
+[547/578] IXI617-Guys-1090 ok {'dice': 0.9667, 'ncc': 0.4615, 'native_brain_ml': 1593.4, 'seconds': 38.1}
+[548/578] IXI618-Guys-1091 ok {'dice': 0.9588, 'ncc': 0.4161, 'native_brain_ml': 1420.8, 'seconds': 38.5}
+[549/578] IXI619-Guys-1099 ok {'dice': 0.9685, 'ncc': 0.4709, 'native_brain_ml': 1638.6, 'seconds': 37.8}
+[550/578] IXI621-Guys-1100 ok {'dice': 0.9635, 'ncc': 0.4238, 'native_brain_ml': 1316.5, 'seconds': 35.5}
+[551/578] IXI622-Guys-1102 ok {'dice': 0.9688, 'ncc': 0.4465, 'native_brain_ml': 1607.3, 'seconds': 40.2}
+[552/578] IXI623-Guys-1076 ok {'dice': 0.9668, 'ncc': 0.4692, 'native_brain_ml': 1715.3, 'seconds': 38.9}
+[553/578] IXI625-Guys-1098 ok {'dice': 0.9706, 'ncc': 0.4704, 'native_brain_ml': 1542.2, 'seconds': 37.8}
+[554/578] IXI626-Guys-1094 ok {'dice': 0.9632, 'ncc': 0.4099, 'native_brain_ml': 1542.0, 'seconds': 35.1}
+[555/578] IXI627-Guys-1103 ok {'dice': 0.9616, 'ncc': 0.4503, 'native_brain_ml': 1295.5, 'seconds': 35.1}
+[556/578] IXI629-Guys-1095 ok {'dice': 0.9643, 'ncc': 0.4696, 'native_brain_ml': 1455.7, 'seconds': 36.8}
+[557/578] IXI631-HH-2651 ok {'dice': 0.9694, 'ncc': 0.5017, 'native_brain_ml': 1333.6, 'seconds': 36.6}
+[558/578] IXI632-HH-2652 ok {'dice': 0.969, 'ncc': 0.4886, 'native_brain_ml': 1363.1, 'seconds': 33.2}
+[559/578] IXI630-Guys-1108 ok {'dice': 0.9758, 'ncc': 0.489, 'native_brain_ml': 1434.7, 'seconds': 39.4}
+[560/578] IXI633-HH-2689 ok {'dice': 0.9615, 'ncc': 0.4769, 'native_brain_ml': 1631.9, 'seconds': 36.8}
+[561/578] IXI634-HH-2690 ok {'dice': 0.9646, 'ncc': 0.5092, 'native_brain_ml': 1504.2, 'seconds': 36.7}
+[562/578] IXI635-HH-2691 ok {'dice': 0.9667, 'ncc': 0.5041, 'native_brain_ml': 1669.3, 'seconds': 37.0}
+[563/578] IXI638-HH-2786 ok {'dice': 0.9661, 'ncc': 0.4303, 'native_brain_ml': 1632.8, 'seconds': 35.5}
+[564/578] IXI637-HH-2785 ok {'dice': 0.971, 'ncc': 0.5399, 'native_brain_ml': 1434.9, 'seconds': 39.4}
+[565/578] IXI636-HH-2733 ok {'dice': 0.9672, 'ncc': 0.5105, 'native_brain_ml': 1674.3, 'seconds': 40.1}
+[566/578] IXI639-Guys-1088 ok {'dice': 0.9653, 'ncc': 0.3331, 'native_brain_ml': 1650.5, 'seconds': 36.6}
+[567/578] IXI640-Guys-1106 ok {'dice': 0.9542, 'ncc': 0.3601, 'native_brain_ml': 1459.5, 'seconds': 36.1}
+[568/578] IXI641-Guys-1105 ok {'dice': 0.9636, 'ncc': 0.4221, 'native_brain_ml': 1576.6, 'seconds': 38.5}
+[569/578] IXI642-Guys-1104 ok {'dice': 0.9561, 'ncc': 0.4496, 'native_brain_ml': 1462.0, 'seconds': 34.7}
+[570/578] IXI643-HH-2787 ok {'dice': 0.9727, 'ncc': 0.5408, 'native_brain_ml': 1632.5, 'seconds': 37.8}
+[571/578] IXI644-Guys-1121 ok {'dice': 0.9689, 'ncc': 0.4129, 'native_brain_ml': 1689.3, 'seconds': 35.5}
+[572/578] IXI646-HH-2653 ok {'dice': 0.9692, 'ncc': 0.4727, 'native_brain_ml': 1345.3, 'seconds': 34.6}
+[573/578] IXI648-Guys-1107 ok {'dice': 0.9653, 'ncc': 0.465, 'native_brain_ml': 1488.7, 'seconds': 35.0}
+[574/578] IXI651-Guys-1118 ok {'dice': 0.9556, 'ncc': 0.3761, 'native_brain_ml': 1245.6, 'seconds': 34.8}
+[575/578] IXI652-Guys-1116 ok {'dice': 0.9648, 'ncc': 0.489, 'native_brain_ml': 1589.6, 'seconds': 37.0}
+[576/578] IXI661-HH-2788 ok {'dice': 0.9666, 'ncc': 0.4657, 'native_brain_ml': 1222.6, 'seconds': 34.2}
+[577/578] IXI653-Guys-1122 ok {'dice': 0.9635, 'ncc': 0.4737, 'native_brain_ml': 1552.6, 'seconds': 35.6}
+[578/578] IXI662-Guys-1120 ok {'dice': 0.9677, 'ncc': 0.4694, 'native_brain_ml': 1599.7, 'seconds': 26.2}
+ALL DONE

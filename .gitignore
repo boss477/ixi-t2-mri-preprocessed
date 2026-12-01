@@ -1,0 +1,15 @@
+# Large binary / raw / environment directories
+env/
+kaggle_cache/
+ref/
+processed/images/
+processed/masks/
+processed/transforms/
+processed/_work/
+_work_backup/
+processed/dataset-metadata.json
+
+# Python caches
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
